@@ -2,12 +2,12 @@ Guía Devolución API Doc.
 Versión 1.0
 Agosto 2014
 
-1. Introducción# 
-Esta guía provee una breve explicación técnica de la llamada a la API de MYMOID requerida para realizar la devolución de una operación previamente ejecutada.
+1. Introducción 
+  Esta guía provee una breve explicación técnica de la llamada a la API de MYMOID requerida para realizar la      devolución de una operación previamente ejecutada.
 
 
-2. Implementación# 
-Paso 5: Realizar una devolución Endpoint
+2. Implementación 
+ Paso 5: Realizar una devolución Endpoint
 
 
 Ejemplo
@@ -26,6 +26,7 @@ Ejemplo de respuesta
    "status": true,
    "code": 0,
    "data": {
+
          "paymentOrderId":"cda492e9b993a703908ea61e6898e3371b8dd7ca5a8f70e2075f3e1bb486f4a8",
          "shortCode": "P2QMGL",
          "currencyCode": "EUR",
