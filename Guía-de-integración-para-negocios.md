@@ -171,7 +171,8 @@ Ejemplo del cuerpo POST de callback, pago fallido (tarjeta rechazada por el banc
       }
      }
 
-1. Posibles códigos de error devueltos en el callback    
+1. Posibles códigos de error devueltos en el callback
+    
 Message: Error authenticating paymentMethod.  
 Code: Validator.mymoPay.paymentMethodAuthenticationError  
 
