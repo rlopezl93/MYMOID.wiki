@@ -27,13 +27,13 @@ de MYMOID.
          GENERIC VALIDATOR ERROR = 200  
 
 1. Generic service exceptions 3xx  
-       Generic ServiceException         
-         GENERIC SERVICE ERROR = 300    
-         GENERIC SERVICE CONTENT NOT FOUND = 301      
-         GENERIC SERVICE OPERATION NOT ALLOWED = 302    
-         GENERIC SERVICE MAX ATTEMPTS REACHED = 303  
-       Generic bad DTO format  
-         INVALID DTO = 400  
+       Generic ServiceException             
+           GENERIC SERVICE ERROR = 300    
+           GENERIC SERVICE CONTENT NOT FOUND = 301      
+           GENERIC SERVICE OPERATION NOT ALLOWED = 302    
+           GENERIC SERVICE MAX ATTEMPTS REACHED = 303  
+       Generic bad DTO format    
+           INVALID DTO = 400  
 
 1. MymoDev 5xx    
       INVALID INSTALLATION = 501    
