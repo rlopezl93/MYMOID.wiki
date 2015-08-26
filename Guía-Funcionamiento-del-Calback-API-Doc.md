@@ -14,6 +14,7 @@ firma de los datos más importantes que luego serán enviados al comercio.
 Paso 2: Una vez realizada la firma de los datos por MYMOID, la información es enviada al comercio a través del
 método ‘Post’ a la URL de destino designada en el momento del registro del mismo.
 
+
 * Llamada de error
     
 Paso 1: En el momento en que se intenta realizar el pago y este es denegado se dispara el evento al igual que en una
@@ -30,6 +31,7 @@ aun en la base de datos, si el pago no es encontrado la firma y envío del callb
 
 Paso 2: Una vez realizada la firma correspondiente de los datos el callback es enviado. En caso de que la respuesta
 del servidor externo (Cliente) sea distinta a ‘status -­ 200’ MYMOID es notificado y el proceso es terminado; si no es posible realizar el método de envío por parte de MYMOID este es almacenado en cola de envío, para ser enviado cuando el funcionamiento correcto de MYMOID sea restablecido.
+
 
 * Llamada de error
     
