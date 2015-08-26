@@ -27,8 +27,7 @@ Llamada
 
 Ejemplo de respuesta
 
-{    
-    
+ {        
    "status": true,    
    "code": 0,    
    "data": {    
@@ -42,6 +41,6 @@ Ejemplo de respuesta
     "concept": "string concept",
     "status": "REFUNDED",
     "currentStatus": {}
-
      }
+
    }
