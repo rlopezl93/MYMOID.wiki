@@ -1,23 +1,23 @@
-Guía Devolución API Doc.
+# Guía Devolución API Doc.
 Versión 1.0
 Agosto 2014
 
-# 1. Introducción     
+## 1. Introducción     
   Esta guía provee una breve explicación técnica de la llamada a la API de MYMOID requerida para realizar la      devolución de una operación previamente ejecutada.
 
 
-# 2. Implementación 
+## 2. Implementación 
  Paso 5: Realizar una devolución 
 
-# Endpoint
+Endpoint
 
 protocolo://servidor/pay/order/refund/
 
-# Ejemplo
+Ejemplo
 
 https://api.mymoid.com/pay/order/refund/12638b9e0dbfbd51ae8469c07bb2d8399df1993693a8657b83a18dbfaf884d55
 
-# Llamada
+Llamada
 
  Verbo: PUT
  URL: [ENDPOINT]
