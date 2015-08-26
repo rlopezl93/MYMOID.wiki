@@ -55,13 +55,13 @@ Ejemplo de respuesta para un pago recurrente erróneo:
      "status": false,
      "code": 200,
      "data": [
-             {
-              "message": "Generic gateway error",
-              "code": "Validator.mymoPay.genericGatewayError",
-              "params": {
-                         "status": "AVAILABLE",
-                         "paymentOrderId": "843c36fb950479bc01e0b2bdb1caba3a6225213a20ec1f523029c1f5b37fb191"
-               }
-              }
-             ]
+           {
+            "message": "Generic gateway error",
+            "code": "Validator.mymoPay.genericGatewayError",
+            "params": {
+                     "status": "AVAILABLE",
+                     "paymentOrderId": "843c36fb950479bc01e0b2bdb1caba3a6225213a20ec1f523029c1f5b37fb191"
+             }
+            }
+          ]
      }
