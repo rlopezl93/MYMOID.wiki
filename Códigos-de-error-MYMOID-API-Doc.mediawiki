@@ -16,22 +16,27 @@ de MYMOID.
 1. Generic ResourceException  
        GENERIC RESOURCE ERROR = 100
 
-1. ResourceException family 1xx    
+1. ResourceException family 1xx  
+  
        Provided username exists and is verified          
          USERNAME EXISTS = 101  
+
        Error in validation of phone when user retries too many times      
          PHONE VALIDATION MAX ATTEMPTS REACHED = 102  
 
-1. Validator family codes 2xx     
+1. Validator family codes 2xx
+     
        Generic validations errors  
          GENERIC VALIDATOR ERROR = 200  
 
-1. Generic service exceptions 3xx  
+1. Generic service exceptions 3xx
+  
        Generic ServiceException             
            GENERIC SERVICE ERROR = 300    
            GENERIC SERVICE CONTENT NOT FOUND = 301      
            GENERIC SERVICE OPERATION NOT ALLOWED = 302    
-           GENERIC SERVICE MAX ATTEMPTS REACHED = 303  
+           GENERIC SERVICE MAX ATTEMPTS REACHED = 303
+  
        Generic bad DTO format    
            INVALID DTO = 400  
 
