@@ -17,9 +17,9 @@ de MYMOID.
        GENERIC RESOURCE ERROR = 100
 
 1. ResourceException family 1xx    
-       Provided username exists and is verified      
+       Provided username exists and is verified          
          USERNAME EXISTS = 101  
-       Error in validation of phone when user retries too many times  
+       Error in validation of phone when user retries too many times      
          PHONE VALIDATION MAX ATTEMPTS REACHED = 102  
 
 1. Validator family codes 2xx     
@@ -27,7 +27,7 @@ de MYMOID.
          GENERIC VALIDATOR ERROR = 200  
 
 1. Generic service exceptions 3xx  
-       Generic ServiceException    
+       Generic ServiceException         
          GENERIC SERVICE ERROR = 300    
          GENERIC SERVICE CONTENT NOT FOUND = 301      
          GENERIC SERVICE OPERATION NOT ALLOWED = 302    
@@ -57,8 +57,8 @@ de MYMOID.
 1. MymoId 8xx  
      UNVERIFIED USER = 801  
 
-1. MymoPay 9xx
-     CREDITCARD ERROR = 901
-     DUPLICATE PAYMENT METHOD ERROR = 902
-     DUPLICATE MERCHANT ERROR = 903
-     INVALID PROMOTIONAL CODE = 904
+1. MymoPay 9xx  
+     CREDITCARD ERROR = 901  
+     DUPLICATE PAYMENT METHOD ERROR = 902  
+     DUPLICATE MERCHANT ERROR = 903  
+     INVALID PROMOTIONAL CODE = 904  
