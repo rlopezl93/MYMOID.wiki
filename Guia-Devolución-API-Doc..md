@@ -11,7 +11,7 @@ Agosto 2014
 
 Endpoint
 
-protocolo://servidor/pay/order/refund/
+    protocolo://servidor/pay/order/refund/
 
 Ejemplo
 
@@ -33,15 +33,17 @@ Ejemplo de respuesta
       "code": 0,    
       "data": {    
 
-    "paymentOrderId":"cda492e9b993a703908ea61e6898e3371b8dd7ca5a8f70e2075f3e1bb486f4a8",
-    "shortCode": "P2QMGL",
-    "currencyCode": "EUR",
-    "amount": 2000,
-    "merchantId":"741f8f58d8c2a44c9600a6059f049ba805098650e105264eb06cd772e345577b",
-    "reference": "string reference",
-    "concept": "string concept",
-    "status": "REFUNDED",
-    "currentStatus": {}
-     }
+            "paymentOrderId":"
+                "cda492e9b993a703908ea61e6898e3371b8dd7ca5a8f70e2075f3e1bb486f4a8",
+            "shortCode": "P2QMGL",
+            "currencyCode": "EUR",
+            "amount": 2000,
+            "merchantId":"
+                "741f8f58d8c2a44c9600a6059f049ba805098650e105264eb06cd772e345577b",
+            "reference": "string reference",
+            "concept": "string concept",
+            "status": "REFUNDED",
+            "currentStatus": {}
+       }
 
     }
