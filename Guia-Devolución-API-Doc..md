@@ -45,5 +45,4 @@ Ejemplo de respuesta
             "status": "REFUNDED",
             "currentStatus": {}
        }
-
     }
