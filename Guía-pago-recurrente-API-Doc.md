@@ -10,7 +10,8 @@ Para empezar a utilizar esta guía, el comercio debe estar ya registrado en MYMO
  
 Para implementar este servicio necesitará crear una nueva orden de pago basada en un pago ya realizado. Debe ser una operación realizada porque MYMOID debe corroborar que el usuario acepto realizar el pago y la tarjeta de crédito usada es correcta.  
 
-Endpoint  
+Endpoint
+  
     protocol://server/pay/order/reissue/{orderid}
 
 Ejemplo:
@@ -26,6 +27,7 @@ Este método tomara las especificaciones para la orden de pago de los argumentos
 pago inicial. Al no conocer el comercio el id de la nueva orden de pago que se generará, es necesario que este id aparezca en la respuesta de la petición. En caso de que el reissue se haya realizado correctamente, el paymentOrderId de la nueva orden de pago y su estado aparecerán en el apartado “data” de la respuesta json de la petición. Si por el contrario se hubiera producido un error al realizar la operación, estarán en el subapartado params del atributo data de la respuesta. A continuación se muestra una ejemplo de respuesta de la petición para ambos casos:
 
 Ejemplo de respuesta para un pago recurrente correcto
+
 
 {
     "status": true,
