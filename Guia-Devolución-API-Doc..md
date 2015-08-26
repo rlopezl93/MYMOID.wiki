@@ -17,15 +17,15 @@ Ejemplo
 
 https://api.mymoid.com/pay/order/refund/12638b9e0dbfbd51ae8469c07bb2d8399df1993693a8657b83a18dbfaf884d55
 
-Llamada
+Llamada     
 
- Verbo: PUT
- URL: [ENDPOINT]
- Entrada: Identificador de la orden de pago
- Salida: : PaymentOrderDTO
+ Verbo: PUT    
+ URL: [ENDPOINT]    
+ Entrada: Identificador de la orden de pago    
+ Salida: : PaymentOrderDTO    
 
 
-# Ejemplo de respuesta
+Ejemplo de respuesta
 
 {    
     
