@@ -27,10 +27,11 @@ Llamada
 
 Ejemplo de respuesta
 
+
  {        
-   "status": true,    
-   "code": 0,    
-   "data": {    
+    "status": true,    
+    "code": 0,    
+    "data": {    
 
     "paymentOrderId":"cda492e9b993a703908ea61e6898e3371b8dd7ca5a8f70e2075f3e1bb486f4a8",
     "shortCode": "P2QMGL",
