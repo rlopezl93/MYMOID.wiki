@@ -9,34 +9,34 @@ requerida para realizar dichas integraciones.
 ## 2. Guía Integración del formulario de pago
 En esta guía veremos la serie de pasos a seguir para integrar el formulario de pago de MYMOID
 
-1. Generaciones de ordenes de pago  
+**1. Generaciones de ordenes de pago**
 La generación de una orden de pago consiste en “preparar” una orden que será enviada al usuario, a través de diversos métodos disponibles en la plataforma de MYMOID, para que este pueda realizar el pago requerido en la orden,
 es decir, un pago en la plataforma siempre tendrá relacionado una orden de pago.
 En este apartado interactuaremos con la plataforma mediante llamadas https, para esto necesitaremos referirnos a la
 documentación de “Guía de integración avanzada” donde encontraremos la configuración y “llamadas” necesarias para
 la correcta interacción con nuestra plataforma.
 
-1. Cargar el formulario de pago  
+**1. Cargar el formulario de pago**  
 Este formulario web será empleado para cargar una orden de pago en la pantalla, es decir, una vez generada la orden
 de pago de manera correcta, mostrar los datos de dicha orden y solicitar los datos de la tarjeta con la cual se va
 a efectuar el pago.
 En este caso para integrar el formulario de pago en su web necesitara dirigirse a la documentación “Guía de integración formulario de pago”, en esta documentación encontrara toda información necesaria para cargar el formulario de pago de forma correcta.
 
-1. Personalización formulario de pago  
+**1. Personalización formulario de pago**  
 Opcionalmente podemos optar por personalizar el formulario de pago en el cual cargamos las ordenes a los usuarios,
 para esto debemos ponernos en contacto con el departamento comercial y referirnos a la documentación “Personalización TPV” donde encontraremos los requisitos necesarios para poder personalizar el Formulario de pago.
 
-1. Respuesta de la plataforma  
+**1. Respuesta de la plataforma**  
 Luego de realizar un pago de forma correcta la plataforma nos enviara una notificación llamada “callback” a través
 de una llamada http, a una url aportada por el comercio, para confirmar que la orden de pago fue procesada
 correctamente, para configurar estas llamadas necesitaremos la documentación “Guía de funcionamiento del Callback”.
 
-1. Comprobar la respuesta de la plataforma  
+**1. Comprobar la respuesta de la plataforma**  
 La respuesta recibida de la plataforma contendrá una firma, hecha por la misma, para poder autenticar la veracidad
 de los datos mas importantes recibidos en el “callback”, en caso de querer comprobar dicha notificación debemos hacer uso de la documentación “Guía de autenticación de Notificación de Pago” donde encontraremos la información
 necesaria.
 
-1. Posibles errores de plataforma  
+**1. Posibles errores de plataforma**  
 Al intentar realizar un pago podremos recibir errores desde la plataforma, para identificar estos errores debemos recurrir a la documentación “Guía códigos de Error MYMOID”.
 
 1. Realizar una devolución  
