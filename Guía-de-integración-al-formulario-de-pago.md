@@ -20,7 +20,7 @@ URL
 Ejemplo 
 https://api.mymoid.com/tpv/?p=NK3NM3
 
-**REDIRECCION CON PARAMETROS DE REDIRECCION FINAL**
+**REDIRECCION CON PARAMETROS DE REDIRECCION FINAL**  
 URL  
 
     protocolo://servidor/tpv/?p={SHORT_CODE}&urlok={URL_OK}&urlko={URL_KO}
