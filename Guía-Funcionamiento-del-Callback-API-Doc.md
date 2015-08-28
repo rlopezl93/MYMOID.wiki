@@ -6,38 +6,38 @@ Esta guía provee información detallada acerca de los funcionamientos estándar
 pago.
 
 ## 2. Procesos
-* Llamada estándar
+* **Llamada estándar**
     
-Paso 1: Al realizar un pago se dispara el evento por el cual se extrae la información del mismo y se procede a la
+**Paso 1**: Al realizar un pago se dispara el evento por el cual se extrae la información del mismo y se procede a la
 firma de los datos más importantes que luego serán enviados al comercio.
 
-Paso 2: Una vez realizada la firma de los datos por MYMOID, la información es enviada al comercio a través del
+* Paso 2: Una vez realizada la firma de los datos por MYMOID, la información es enviada al comercio a través del
 método ‘Post’ a la URL de destino designada en el momento del registro del mismo.
 
 
-* Llamada de error
+* **Llamada de error**
     
-Paso 1: En el momento en que se intenta realizar el pago y este es denegado se dispara el evento al igual que en una
+**Paso 1**: En el momento en que se intenta realizar el pago y este es denegado se dispara el evento al igual que en una
 llamada estándar con la diferencia que en este caso el mensaje y el código del error son incluidos en la firma
 realizada por MYMOID. Listado de errores *1
 
-Paso 2: El método de envío es el mismo que en la llamada estándar.
+**Paso 2**: El método de envío es el mismo que en la llamada estándar.
 
 ## 3. Política de reintentos  
 * Llamada estándar
     
-Paso 1: MYMOID tiene establecida una política de tres intentos en el caso de que el pago realizado no se encuentre
+**Paso 1**: MYMOID tiene establecida una política de tres intentos en el caso de que el pago realizado no se encuentre
 aun en la base de datos, si el pago no es encontrado la firma y envío del callback no es realizado.  
 
-Paso 2: Una vez realizada la firma correspondiente de los datos el callback es enviado. En caso de que la respuesta
+**Paso 2**: Una vez realizada la firma correspondiente de los datos el callback es enviado. En caso de que la respuesta
 del servidor externo (Cliente) sea distinta a ‘status -­ 200’ MYMOID es notificado y el proceso es terminado; si no es posible realizar el método de envío por parte de MYMOID este es almacenado en cola de envío, para ser enviado cuando el funcionamiento correcto de MYMOID sea restablecido.
 
 
-* Llamada de error
+* **Llamada de error**
     
-Paso 1: Al producir el error de pago no es necesario almacenarlo en la base de datos como un pago realizado, por lo cual en caso de error el callback seria enviado inmediatamente sin reintentos.
+**Paso 1**: Al producir el error de pago no es necesario almacenarlo en la base de datos como un pago realizado, por lo cual en caso de error el callback seria enviado inmediatamente sin reintentos.
 
-Paso 2: La configuración del envío de callback de error es la misma que para una llamada estándar.
+**Paso 2**: La configuración del envío de callback de error es la misma que para una llamada estándar.
 
 ## 4. Listado de posibles errores recibidos
 mensaje: Error authenticating paymentMethod. 
