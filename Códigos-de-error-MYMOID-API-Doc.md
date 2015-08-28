@@ -9,13 +9,16 @@ de MYMOID.
 
 
 ## 2. Listado de Errores
-1. **Unknown exception**  
+1. **Unknown exception** 
+ 
        UNKNOWN(-1)
 
 1. **All OK**  
+
        OK(0)
 
 1. **Generic ResourceException**  
+
        GENERIC RESOURCE ERROR = 100
 
 1. **ResourceException family 1xx**  
@@ -43,10 +46,12 @@ de MYMOID.
            INVALID DTO = 400  
 
 1. **MymoDev 5xx**    
+
       INVALID INSTALLATION = 501    
       SMS PROVIDER ERROR = 502  
 
 1. **MymoSecurity 6xx**    
+
       MISSING USER ID = 601    
       UNSUPPORTED VERIFICATION TYPE = 602    
       ON COOLDOWN = 603      
@@ -58,13 +63,16 @@ de MYMOID.
       METHOD NOT ALLOWED =609  
 
 1. **MymoAuth 7xx**  
+
      VERIFICATION FAILURE = 701    
      OFFLINE EXCEEDED = 702    
 
 1. **MymoId 8xx**  
+
      UNVERIFIED USER = 801  
 
 1. **MymoPay 9xx**  
+
      CREDITCARD ERROR = 901  
      DUPLICATE PAYMENT METHOD ERROR = 902  
      DUPLICATE MERCHANT ERROR = 903  
