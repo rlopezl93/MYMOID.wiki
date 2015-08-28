@@ -2,9 +2,9 @@
 ### MYMOID, el pago por móvil que se adapta a tí.
 
 A continuación, le presentamos la documentación donde se explica el funcionamiento de esta aplicación, con los pasos que se han de seguir si desea implementarla:  
-* [Guía de documentación](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-de-documentaci%C3%B3n).
+* [Guía de documentación](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-de-documentaci%C3%B3n)
 * [Guía de integración avanzada](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-de-integraci%C3%B3n-para-negocios)
-* [Guía rápida para negocios](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-r%C3%A1pida-para-negocios)
+* [Guía rápida para negocios](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-r%C3%A1pida-para-negocios).
 * [Guía de integración del formulario de pago](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-de-integraci%C3%B3n-al-formulario-de-tarjeta)
 * [Guía de personalización TPV](https://github.com/rlop03/MYMOID/wiki/Guia-personalizaci%C3%B3n-web-TPV)
 * [Guía de funcionamiento del Callback](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-Funcionamiento-del-Calback-API-Doc)
