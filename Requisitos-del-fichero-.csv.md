@@ -1,4 +1,4 @@
-# Requisitos del fichero CSV
+# Requisitos del fichero .csv
 Versión 1.0 2013
 
 ## 1. Información del documento
