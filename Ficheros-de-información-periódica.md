@@ -22,13 +22,13 @@ Este fichero informa sobre las operaciones procesadas por el comercio desde las 
 El formato de ese fichero es abierto y adaptado al comercio según sus necesidades.
 
 ### 3.1. Formato de fichero
-* Cabecera  
+* **Cabecera**  
 
 ![](https://cloud.githubusercontent.com/assets/13959217/9541979/63c96b8e-4d6d-11e5-9da3-04ef026f3e44.png)
 
 El fichero contiene un único tipo de registro, con los datos separados por el carácter punto y coma (;) y cuyo formato es el siguiente:
 
-* Registro de operación
+* **Registro de operación**
 
 ![](https://cloud.githubusercontent.com/assets/13959217/9541981/63cb7172-4d6d-11e5-85ab-302e5845f9ac.png)
 ![](https://cloud.githubusercontent.com/assets/13959217/9541986/63e482a2-4d6d-11e5-9bf2-41935635733a.png)
