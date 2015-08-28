@@ -15,23 +15,23 @@ La cabecera que se debe utilizar es 'Authorization' encargada, por definición, 
 
 En primer lugar se debe concatenar el ID de aplicación, seguido del símbolo ':' y seguido de la clave secreta de aplicación. Esto lo convertimos a Base64 y el resultado lo concatenamos a continuación del texto 'Basic '.
 
-### Paso 1: Creación de órdenes de pago**
+### Paso 1: Creación de órdenes de pago
 
-Endpoint
+**Endpoint**
 
     protocolo://servidor/views/button/order
 
-Ejemplo:  
+**Ejemplo:**  
 https://api.mymoid.com/views/button/order  
 
-Llamada  
+**Llamada**  
   • Verbo: POST  
   • URL: [ENDPOINT]  
   • Entrada: OrderDTO  
   • Salida: PaymentOrderOutDTO  
 Mediante esta llamada puedes crear ordenes de pago que estarán inmediatamente listas para su ejecución.  
   
-Ejemplo  
+**Ejemplo**  
 
 Cuerpo de la solicitud POST para crear una orden de pago sin preautorización:
 
@@ -63,42 +63,42 @@ Nota: contiene los campos pertenecientes al formato estándar de respuesta del A
       }
      }
 
-### Paso 2: Enviar notificación al usuario**
+### Paso 2: Enviar notificación al usuario
 Envío de una notificación push al dispositivo del usuario.
 
-Endpoint
+**Endpoint**
 
     protocolo://servidor/views/button/order/{paymentOrderId}/push/{phone}
 
-Ejemplo: https://api.mymoid.com/views/button/order/bb139e49f8431baf3f0a73abba48e50626a68de7907a77f9d5567181d674dd6d/push/+34777777777
+**Ejemplo:** https://api.mymoid.com/views/button/order/bb139e49f8431baf3f0a73abba48e50626a68de7907a77f9d5567181d674dd6d/push/+34777777777
 
-Llamada  
+**Llamada**  
   • Verbo: PUT  
   • URL: [ENDPOINT]  
   • Entrada:  
   • Salida:  
 
-Ejemplo de respuesta
+**Ejemplo de respuesta**
     {
     }
 
-### Paso 3: Consultar el estado de la orden**
+### Paso 3: Consultar el estado de la orden
 Si quieres puedes consultar activamente el estado de la orden de pago para ver si se ha llegado a pagar o no (polling).
 
-Endpoint
+**Endpoint**
 
     protocolo://servidor/pay/order
 
-Ejemplo:  
+**Ejemplo:**  
 https://api.mymoid.com/pay/order/62168ceddec16d15f1b15114a75c4c957eae30315f3b81615da52a790736c9f1
 
-Llamada  
+**Llamada**  
   • Verbo: GET  
   • URL: [ENDPOINT]/{paymentOrderId}  
   • Entrada: identificador de la orden de pago  
   • Salida: PaymentOrderOutDTO  
 
-Ejemplo de respuesta
+**Ejemplo de respuesta**
 
 
     {
@@ -119,11 +119,11 @@ Ejemplo de respuesta
      }
     }
 
-### Paso 4: Interceptar el callback**  
+### Paso 4: Interceptar el callback 
 
 A parte de la confirmación "online" de la operación de pago, MYMOID realiza una llamada "callback" a la URL que hayas indicado a nuestro equipo de soporte. Esta URL debe poder interpretar los datos del callback y devolver una respuesta con un código de estado HTTP OK (200). La solicitud realizada por MYMOID es un POST. A continuación mostramos dos ejemplos del contenido de la llamada:
 
-Ejemplo del cuerpo POST de callback, pago realizado con éxito  
+**Ejemplo del cuerpo POST de callback, pago realizado con éxito:**  
 
 
     {
@@ -146,7 +146,7 @@ Ejemplo del cuerpo POST de callback, pago realizado con éxito
       }
      }
 
-Ejemplo del cuerpo POST de callback, pago fallido (tarjeta rechazada por el banco):
+**Ejemplo del cuerpo POST de callback, pago fallido (tarjeta rechazada por el banco):**
 
 
     {
@@ -199,23 +199,23 @@ Code: Validator.mymoPay.paymentMethodAuthenticationError
 Message: Operation not allowed for this payment method, use another  
 Code: Validator.mymoPay.paymentMethodNotValid  
 
-* Paso 5: Cancelar una orden de Pago  
+### Paso 5: Cancelar una orden de Pago  
 Cancelar una orden de pago
 
-Endpoint
+**Endpoint**
 
     protocolo://servidor/pay/order/cancel/
 
-Ejemplo:  
+**Ejemplo:**  
 https://api.mymoid.com/pay/order/cancel/  
 
-Llamada  
+**Llamada**  
   • Verbo: PUT
   • URL: [ENDPOINT]/{paymentOrderId}
   • Entrada:
   • Salida: PaymentOrderOutDTO
 
-Ejemplo de respuesta
+**Ejemplo de respuesta**
 
 
     {
@@ -235,28 +235,28 @@ Ejemplo de respuesta
     }
 
 ## 4. DTOs
-OrderDTO
-@NotNull
+**OrderDTO**
+**@NotNull**
   
     String reference; // referencia interna de negocio. Se muestra al usuario.  
-@NotNull
+**@NotNull**
  
     String concept; // concepto del pago. Se muestra al usuario.  
-@NotNull    
-@Max(999999)
+**@NotNull**    
+**@Max(999999)**
  
     int amount; // cantidad del pago. Se muestra al usuario. Esta cantidad no debe contener fracciones por tanto las dos ultimas cifras se tratan como decimales; por ejemplo un pago de 49,99€ debería rellenar este campo con 4999.  
-@NotNull
+**@NotNull**
 
     String currency; // moneda del pago. En estos momentos el único valor aceptado por este campo es EUR
-@NotNull
+**@NotNull**
 
      PaymentOrderType payType; // tipo de la orden de pago. (PAY para órdenes que son cobradas al instante y PREAUTH para órdenes que será necesario autorizarlas en un futuro).  
-@Size(max = 256)
+**@Size(max = 256)**
 
     String payload; // datos adicionales para el negocio. Transparente a MYMOID, se devuelve en el proceso de callback.
 
-PaymentOrderOutDTO  
+**PaymentOrderOutDTO**  
 Esta información se devuelve como el resultado de una creación correcta de orden de pago.
 
     String paymentOrderId; // identificador de la orden de pago
@@ -269,12 +269,12 @@ Esta información se devuelve como el resultado de una creación correcta de ord
     String status; // el estado de la orden de pago. Ver Estados de una Orden de Pago
 
 ## 5. Estados de una orden de pago
-AVAILABLE: Orden disponible para ser ejecutada.  
-PREAUTH: Orden ya ejecutada por el usuario y efectivo retenido en su cuenta bancaria, pero que era de tipo PREAUTH y necesita ser confirmada.  
-PREAUTH_REFUNDED: Orden de tipo PREAUTH la cual fue ejecutada por el usuario, pero el negocio la ha devuelto, devolviendo el efectivo retenido al cliente a su cuenta bancaria.  
-PREAUTH_EXPIRED: Orden previamente ejecutada por el usuario, pero que no se ha confirmado por el negocio en un periodo de tiempo variable (suele ser de 72 horas).  
-PAID: Orden pagada.  
-PARTIALLY_REFUNDED: Orden parcialmente devuelta al usuario por el negocio.  
-REFUNDED: Orden devuelta al usuario por el negocio.  
-CANCELLED: Orden cancelada por el negocio. Sólo se puede llegar a este estado desde una orden en estado AVAILABLE.  
-EXPIRED: Orden expirada. Cuando una orden lleva mucho tiempo inactiva, expira automáticamente.  
+**AVAILABLE:** Orden disponible para ser ejecutada.  
+**PREAUTH:** Orden ya ejecutada por el usuario y efectivo retenido en su cuenta bancaria, pero que era de tipo PREAUTH y necesita ser confirmada.  
+**PREAUTH_REFUNDED:** Orden de tipo PREAUTH la cual fue ejecutada por el usuario, pero el negocio la ha devuelto, devolviendo el efectivo retenido al cliente a su cuenta bancaria.  
+**PREAUTH_EXPIRED:** Orden previamente ejecutada por el usuario, pero que no se ha confirmado por el negocio en un periodo de tiempo variable (suele ser de 72 horas).  
+**PAID:** Orden pagada.  
+**PARTIALLY_REFUNDED:** Orden parcialmente devuelta al usuario por el negocio.  
+**REFUNDED:** Orden devuelta al usuario por el negocio.  
+**CANCELLED:** Orden cancelada por el negocio. Sólo se puede llegar a este estado desde una orden en estado AVAILABLE.  
+**EXPIRED:** Orden expirada. Cuando una orden lleva mucho tiempo inactiva, expira automáticamente.  
