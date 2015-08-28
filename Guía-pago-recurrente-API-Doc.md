@@ -1,4 +1,4 @@
-# Guía pago recurrente API Doc.
+# Guía pago recurrente API Doc
 Versión 1.5 Marzo 2015
 
 ## 1. Introducción
