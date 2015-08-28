@@ -1,4 +1,4 @@
-# Guía de integración al formulario de tarjeta
+# Guía de integración al formulario de pago
 Versión 1.0 Septiembre 2014
 
 ## 1. Introducción
