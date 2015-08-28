@@ -10,3 +10,4 @@
 [Guía de devolución de pago](https://github.com/rlop03/MYMOID/wiki/Guia-Devoluci%C3%B3n-API-Doc.)  
 [Guía para el pago recurrente](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-pago-recurrente-API-Doc)  
 [Ficheros de información periódica](https://github.com/rlop03/MYMOID/wiki/Ficheros-de-informaci%C3%B3n-peri%C3%B3dica)  
+[Requisitos del fichero .csv](https://github.com/rlop03/MYMOID/wiki/Requisitos-del-fichero-CSV)
