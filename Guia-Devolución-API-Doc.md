@@ -1,4 +1,4 @@
-# Guia Devolución API Doc.
+# Guia Devolución API Doc
 Versión 1.0
 Agosto 2014
 
