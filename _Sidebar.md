@@ -8,4 +8,5 @@
 [Guía de autenticación de notificación de pago (Callback)](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-Autenticaci%C3%B3n-de-Notificaci%C3%B3n-de-Pago-(Callback))  
 [Guía códigos de error MYMOID](https://github.com/rlop03/MYMOID/wiki/C%C3%B3digos-de-error-MYMOID-API-Doc)  
 [Guía de devolución de pago](https://github.com/rlop03/MYMOID/wiki/Guia-Devoluci%C3%B3n-API-Doc.)
-[Guía para el pago recurrente](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-pago-recurrente-API-Doc)  
+[Guía para el pago recurrente](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-pago-recurrente-API-Doc)
+[Ficheros de información periódica](https://github.com/rlop03/MYMOID/wiki/Ficheros-de-informaci%C3%B3n-peri%C3%B3dica)
