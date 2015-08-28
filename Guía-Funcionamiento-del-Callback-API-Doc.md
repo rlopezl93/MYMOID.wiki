@@ -24,7 +24,7 @@ realizada por MYMOID. Listado de errores *1
 **Paso 2**: El método de envío es el mismo que en la llamada estándar.
 
 ## 3. Política de reintentos  
-* Llamada estándar
+* **Llamada estándar**
     
 **Paso 1**: MYMOID tiene establecida una política de tres intentos en el caso de que el pago realizado no se encuentre
 aun en la base de datos, si el pago no es encontrado la firma y envío del callback no es realizado.  
