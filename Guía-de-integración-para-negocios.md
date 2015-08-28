@@ -2,7 +2,7 @@
 Versión 1.3 Agosto 2014
 
 ## 1. Introducción  
-En esta guía te explicamos el detalle de las llamadas al API de MYMOID que componen el proceso de pago. Este documento contiene información técnica. Si lo que buscas es la forma más rápida de incorporar MYMOID a tu e-commerce y comenzar a aceptar pagos revisa a la “Guía rápida para negocios”.  
+En esta guía te explicamos el detalle de las llamadas al API de MYMOID que componen el proceso de pago. Este documento contiene información técnica. Si lo que buscas es la forma más rápida de incorporar MYMOID a tu e-commerce y comenzar a aceptar pagos revisa a la “[Guía rápida para negocios](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-r%C3%A1pida-para-negocios)”.  
 Esta guía asume que has podido registrar tu negocio de forma correcta y dispones de los IDs necesarios para realizar las llamadas (e.g. merchant_id, application_id, application_secret)  
 
 ## 2. Pasos para la integración
