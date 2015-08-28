@@ -6,7 +6,7 @@ En esta guía te explicamos el detalle de las llamadas al API de MYMOID que comp
 Esta guía asume que has podido registrar tu negocio de forma correcta y dispones de los IDs necesarios para realizar las llamadas (e.g. merchant_id, application_id, application_secret)  
 
 ## 2. Pasos para la integración
-* Paso 0: Preparación de la cabecera para realizar llamadas a la API
+* **Paso 0: Preparación de la cabecera para realizar llamadas a la API**
     
 Todas las llamadas a la API que no son públicas, deben llevar una cabecera HTTP específica en todas las peticiones para poder identificar y validar a la aplicación del negocio que realiza las mismas.  
 La cabecera que se debe utilizar es 'Authorization' encargada, por definición, de autenticar las peticiones que existen en curso. El contenido que debe llevar la cabecera se debe formar de la siguiente manera:  
@@ -15,7 +15,7 @@ La cabecera que se debe utilizar es 'Authorization' encargada, por definición, 
 
 En primer lugar se debe concatenar el ID de aplicación, seguido del símbolo ':' y seguido de la clave secreta de aplicación. Esto lo convertimos a Base64 y el resultado lo concatenamos a continuación del texto 'Basic '.
 
-* Paso 1: Creación de órdenes de pago
+* **Paso 1: Creación de órdenes de pago**
 
 Endpoint
 
@@ -63,7 +63,7 @@ Nota: contiene los campos pertenecientes al formato estándar de respuesta del A
       }
      }
 
-* Paso 2: Enviar notificación al usuario
+* **Paso 2: Enviar notificación al usuario**
 Envío de una notificación push al dispositivo del usuario.
 
 Endpoint
@@ -82,7 +82,7 @@ Ejemplo de respuesta
     {
     }
 
-* Paso 3: Consultar el estado de la orden
+* **Paso 3: Consultar el estado de la orden**
 Si quieres puedes consultar activamente el estado de la orden de pago para ver si se ha llegado a pagar o no (polling).
 
 Endpoint
@@ -119,7 +119,8 @@ Ejemplo de respuesta
      }
     }
 
-* Paso 4: Interceptar el callback  
+* **Paso 4: Interceptar el callback**  
+
 A parte de la confirmación "online" de la operación de pago, MYMOID realiza una llamada "callback" a la URL que hayas indicado a nuestro equipo de soporte. Esta URL debe poder interpretar los datos del callback y devolver una respuesta con un código de estado HTTP OK (200). La solicitud realizada por MYMOID es un POST. A continuación mostramos dos ejemplos del contenido de la llamada:
 
 Ejemplo del cuerpo POST de callback, pago realizado con éxito  
