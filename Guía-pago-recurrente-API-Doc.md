@@ -48,7 +48,7 @@ pago inicial. Al no conocer el comercio el id de la nueva orden de pago que se g
      }
 
 
-Ejemplo de respuesta para un pago recurrente erróneo:
+**Ejemplo de respuesta para un pago recurrente erróneo:**
 
 
     {
