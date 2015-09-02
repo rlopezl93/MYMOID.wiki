@@ -11,7 +11,7 @@ A continuación, le presentamos la documentación donde se explica el funcionami
 * [Guía de autenticación de notificación de pago (Callback)](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-Autenticaci%C3%B3n-de-Notificaci%C3%B3n-de-Pago-(Callback))
 * [Guía códigos de error MYMOID](https://github.com/rlop03/MYMOID/wiki/C%C3%B3digos-de-error-MYMOID-API-Doc)
 * [Guía de devolución de pago](https://github.com/rlop03/MYMOID/wiki/Guia-Devoluci%C3%B3n-API-Doc)
-* [Guía para el pago recurrente](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-pago-recurrente-API-Doc)
+* [Guía pago recurrente](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-pago-recurrente-API-Doc)
 
 También le adjuntamos información sobre los ficheros que genera la aplicación (en casos como pago fraudulento o retrocesión de alguna compra realizada por el cliente) y el formato que debe tener el fichero CSV donde se almacena los campos que contiene las notificaciones SMS que enviamos a los clientes:  
 * [Ficheros de información periódica](https://github.com/rlop03/MYMOID/wiki/Ficheros-de-informaci%C3%B3n-peri%C3%B3dica)
