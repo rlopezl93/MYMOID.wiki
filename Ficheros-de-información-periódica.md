@@ -28,8 +28,7 @@ El fichero contiene un único tipo de registro, con los datos separados por el c
 
 ## 3. Fichero de retrocesiones
 Las retrocesiones de operaciones (chargebacks) son el instrumento que tiene el titular de la tarjeta para solicitar,
-a través de su entidad financiera (banco emisor), la devolución del importe de dicha compra.  
-Estas retrocesiones se han de ajustar a las normativas de la correspondiente marca de tarjeta (Visa o MasterCard).  
+a través de su entidad financiera (banco emisor), la devolución del importe de dicha compra. Estas retrocesiones se han de ajustar a las normativas de la correspondiente marca de tarjeta (Visa o MasterCard).   
 MYMOID verifica la adecuación de los chargebacks recibidos a dichas reglas, representando directamente al banco
 emisor aquellas retrocesiones que considera que no se ajustan a derecho y cargando en la cuenta del comercio las
 que procedan. En algunos casos puede ser necesario para MYMOID solicitar al establecimiento documentación, ya sea para evaluar la posibilidad de realizar una representación o para documentar dicha representación, y así tener más
