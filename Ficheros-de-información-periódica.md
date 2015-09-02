@@ -6,10 +6,10 @@ Este documento describe el conjunto de ficheros que permite al comercio conocer 
   
 MYMOID ha creado un sistema de ficheros con información sobre la operativa de tarjetas de crédito y débito realizada
 en los comercios. Se trata de los siguientes tipos de ficheros:  
-* **Fichero de operaciones**  
-* **Fichero de retrocesiones**  
-* **Fichero de fraude confirmado**  
-* **Fichero de peticiones de documentación**
+* Fichero de operaciones  
+* Fichero de retrocesiones  
+* Fichero de fraude confirmado  
+* Fichero de peticiones de documentación
 
 ## 2. Fichero de operaciones
 Este fichero informa sobre las operaciones procesadas por el comercio desde las 00:00h hasta las 23:59h de ese día.
