@@ -9,11 +9,11 @@ Versión 1.3 Enero 2014
 2.1. Paso 1: Registrarse como negocio en MYMOID  
 Si aún no has realizado el registro como negocio en la web de MYMOID, escribe a
 info@mymoid.com con los siguientes datos:   
-  • Nombre de la empresa    
-  • Cif    
-  • Persona de contacto  
-  • Correo electrónico    
-  • Teléfono   
+  * Nombre de la empresa    
+  * Cif    
+  * Persona de contacto  
+  * Correo electrónico    
+  * Teléfono   
 
 2.2. Paso 2: Obtener los códigos para la integración de MYMOID  
 Al completar el formulario de registro se le enviarán, a través de un correo electrónico, los códigos necesarios para la integración:  
@@ -116,7 +116,7 @@ Además de la información relativa al pago y los datos propios de tu negocio, e
      src=” https://sandbox-checkout.mymoid.com/scripts/mymoid-button.js”
      …
      …
-    data-sandbox="true">
+     data-sandbox="true">
 
 2. Abrir el botón
 Para crear una orden de pago y poder continuar con el siguiente paso, hay que introducir el
