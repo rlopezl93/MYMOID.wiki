@@ -1,4 +1,4 @@
-# Códigos de error MYMOID API Doc.
+# Códigos de error MYMOID API Doc
 Versión 1.0
 Agosto 2014
 
