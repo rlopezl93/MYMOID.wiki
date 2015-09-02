@@ -45,7 +45,7 @@ Cuerpo de la solicitud POST para crear una orden de pago sin preautorización:
     }
 
 La respuesta del servicio:  
-Nota: contiene los campos pertenecientes al formato estándar de respuesta del API.
+**Nota**: contiene los campos pertenecientes al formato estándar de respuesta del API.
 
     {
      "status": true,
@@ -77,7 +77,7 @@ Envío de una notificación push al dispositivo del usuario.
   * Entrada:  
   * Salida:  
 
-**Ejemplo de respuesta**  
+**Ejemplo de respuesta:**  
 
     {
     }
@@ -98,7 +98,7 @@ https://api.mymoid.com/pay/order/62168ceddec16d15f1b15114a75c4c957eae30315f3b816
   * Entrada: identificador de la orden de pago  
   * Salida: PaymentOrderOutDTO  
 
-**Ejemplo de respuesta**
+**Ejemplo de respuesta:**
 
     {
      "status": true,
@@ -212,7 +212,7 @@ https://api.mymoid.com/pay/order/cancel/
   * Entrada:
   * Salida: PaymentOrderOutDTO
 
-**Ejemplo de respuesta**
+**Ejemplo de respuesta:**
 
     {
      "status": true,
