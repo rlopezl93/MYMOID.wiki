@@ -38,4 +38,4 @@ Por ejemplo: **Technoactivity**-­SMS_**03-­03-­2015**.csv
 ![](https://cloud.githubusercontent.com/assets/13959217/9518852/7b2f1a48-4cba-11e5-8c1e-179d37984fd7.png)
 
 En este caso el recibido por el usuario seria:  
-"ESTIMADO CLIENTE … https://api.mymoid.com/tpv/?p={"CODIGO DE ORDEN DE PAGO"}"
+"ESTIMADO CLIENTE … `https://api.mymoid.com/tpv/?p={"CODIGO DE ORDEN DE PAGO"}"`
