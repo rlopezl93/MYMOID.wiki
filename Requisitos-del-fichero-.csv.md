@@ -27,7 +27,7 @@ El formato del fichero estará dado por una serie de características que enumer
      ***El texto del SMS debe contener “{url}” (sin comillas), sin importar la localización de la misma, que será donde irá ubicada la url de pago de MYMOID. Este mismo será de una longitud máxima de 120 caracteres, sin contar los 5 de “{url}”***
 
    * **FORMATO**:
-     * El fichero será enviado en formato .csv y sus campos estarán delimitados por ‘;’ (PUNTO Y COMA). **La codificación del fichero deberá estar en UTF-­8**
+     * El fichero será enviado en formato .csv y sus campos estarán delimitados por ‘;’ (punto y coma). **La codificación del fichero deberá estar en UTF-­8**
    * **NOMENCLATURA**:
      * El nombre del fichero deberá estar compuesto de:  
        * **MerchantName**-­SMS_**DD-­MM-­AAAA**.csv    
