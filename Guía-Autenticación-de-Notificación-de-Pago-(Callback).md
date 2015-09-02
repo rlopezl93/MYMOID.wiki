@@ -15,7 +15,7 @@ MYMOID utiliza el esquema de clave pública RSA para firmar digitalmente el cont
     Algoritmo de firma SHA-256 con codificación RSA como viene definido 
     en el “OSI Interoperability Workshop”, utilizando las convenciones de rellenado PKCS #1.
 
-La firma resultante se codifica en BASE64 y se incluye en la llamada.
+La firma resultante se codifica en Base64 y se incluye en la llamada.
 
 ### 2.1. Estructura de los datos a firmar
 La cadena base sigue esta estructura en Regex:
@@ -73,7 +73,7 @@ applicationId=3a08a54559eadeb11c7d2e9bd16f7637dbf7065b3b30
 pubkey.pem -signature signature-1.sign
 
 ## 4. Apéndice I
-A continuación se describen en detalle cómoextraer el certificado que contiene la clave pública de una página protegida por SSL/TLS.
+A continuación se describen en detalle cómo extraer el certificado que contiene la clave pública de una página protegida por SSL/TLS.
 
 ### 4.1. Chrome
 * Hacer click en el candado de seguridad que aparecer junto al nombre de dominio en la barra de direcciones
@@ -117,7 +117,7 @@ A continuación se describen en detalle cómoextraer el certificado que contiene
 ![](https://cloud.githubusercontent.com/assets/13959217/9516787/453eb056-4cab-11e5-8808-0a55dbce4771.png)
 
 ### 4.3. Internet Explorer
-• Hacer click en el candado de seguridad que aparecer junto al nombre de
+* Hacer click en el candado de seguridad que aparecer junto al nombre de
 dominio en la barra de direcciones
 
 ![](https://cloud.githubusercontent.com/assets/13959217/9516784/452c08b6-4cab-11e5-9159-439faa1304ad.png)
