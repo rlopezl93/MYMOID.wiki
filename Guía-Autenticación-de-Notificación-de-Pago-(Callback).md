@@ -1,20 +1,12 @@
 # Guía Autenticación de Notificación de Pago (Callback)
 Versión 1.1 Agosto 2014
 
-## 1. Información del documento
-### 1.1 Objeto  
-Este documento describe el proceso aplicado por MYMOID para firmar el contenido de las llamadas de confirmación
-de pago realizadas a las aplicaciones de negocios.
-
-### 1.2. Documentos relacionados  
-Ninguno.
-
-## 2. Introducción
+## 1. Introducción
 Al finalizar un proceso de pago, MYMOID realiza una llamada callback a la URL definida durante el proceso de alta
 de aplicación por parte del negocio. Esa llamada contiene los datos de la orden de pago ejecutada, el usuario y la aplicación que realizaron el pago. Para garantizar la autenticidad del contenido de esa llamada y comprobar que no se ha visto modificado en el trayecto, MYMOID aplica un proceso de firma electrónica a los datos más importantes que componen el cuerpo de la llamada. El comercio puede aplicar el proceso descrito en este documento para verificar la
 autenticidad del mensaje.
 
-## 3. Procedimiento de firma
+## 2. Procedimiento de firma
 MYMOID utiliza el esquema de clave pública RSA para firmar digitalmente el contenido de la llamada. Para ello se parte de una cadena de datos al que se aplica el:
 
     Algoritmo de firma SHA-256 con codificación RSA como viene definido 
@@ -22,7 +14,7 @@ MYMOID utiliza el esquema de clave pública RSA para firmar digitalmente el cont
 
 La firma resultante se codifica en BASE64 y se incluye en la llamada.
 
-### 3.1. Estructura de los datos a firmar
+### 2.1. Estructura de los datos a firmar
 La cadena base sigue esta estructura en Regex:
 
     \{updatedAt=[0-9]{13},\x20userPublicId=[a-z0-9]{64},
@@ -44,14 +36,14 @@ Ejemplo de la cadena base con la sección del error:
     amount=344323,currency=EUR,status=AVAILABLE,applicationId=0a5d18d7208f7a1231d99ad3cdab349cdd82758402b3e
     2a52080eb35c870e51a,errorCode=Validator.mymoPay.genericGatewayError,errorMessage=Generic gateway error}
 
-## 4. Verificación de la firma
-### 4.1. Obtención del certificado
+## 3. Verificación de la firma
+### 3.1. Obtención del certificado
 Para verificar la firma, es necesario disponer de la clave pública de MYMOID. Esa clave está disponible en el certificado público de TECHNOactivity. Para obtener el certificado basta con visitar la página web https://api.mymoid.com y extraer el certificado de conexión SSL.  
 El Apéndice I incluye instrucciones detalladas para extraer el certificado digital utilizando distintos
 navegadores. Luego debemos extraer la llave publica del certificado mediante consola de la siguiente forma
 “openssl x509 -­pubkey -­noout -­in ‘CERTIFICADO’ > ‘LLAVEPUBLICA’”
 
-### 4.2. Verificación
+### 3.2. Verificación
 Para la verificación basta con aplicar los siguientes pasos utilizando la clave pública extraída anteriormente:
   
   1. Convertir la firma recibida en el callback de BASE64 a binario:
@@ -59,7 +51,7 @@ Para la verificación basta con aplicar los siguientes pasos utilizando la clave
   2. Verificar la firma extraída anteriormente usando la llave publica obtenida del certificado y la cadena base
 recibida en el callback: Echo –n “CADENA_BASE” | openssl dgst –sha256 –verify “LLAVEPUBLICA” ­­‐signature “SIGNATURE_FILE”
 
-### 4.3. Ejemplo de Verificación
+### 3.3. Ejemplo de Verificación
 1. echo -n
 "ltPI3ZDkIQqkX6M/60PqsNbR1Fij8tojP8VyZRyZQLGG0pijM92KdknfL
 rJbS6qpuv0uRelNiRm27HJcgFM9eg4fq4d/BEp9U8wz1i4bJbtfY/bFC2Z
@@ -77,10 +69,10 @@ applicationId=3a08a54559eadeb11c7d2e9bd16f7637dbf7065b3b30
 2157874d33a5460f3aff}" | openssl dgst -sha256 -verify
 pubkey.pem -signature signature-1.sign
 
-## 5. Apéndice I
+## 4. Apéndice I
 A continuación se describen en detalle cómoextraer el certificado que contiene la clave pública de una página protegida por SSL/TLS.
 
-### 5.1. Chrome
+### 4.1. Chrome
 * Hacer click en el candado de seguridad que aparecer junto al nombre de dominio en la barra de direcciones
 
 ![](https://cloud.githubusercontent.com/assets/13959217/9516770/3e7a1a3a-4cab-11e5-9b96-477a50b6cb22.png)
@@ -102,7 +94,7 @@ A continuación se describen en detalle cómoextraer el certificado que contiene
 
 ![](https://cloud.githubusercontent.com/assets/13959217/9516774/3e7e8f66-4cab-11e5-9e75-a0d923111d95.png)
 
-### 5.2. Firefox
+### 4.2. Firefox
 • Hacer click en el candado de seguridad que aparecer junto al nombre de dominio en la barra de direcciones
 
 ![](https://cloud.githubusercontent.com/assets/13959217/9516773/3e7d78f6-4cab-11e5-9717-fe73c9c9cf44.png)
@@ -121,7 +113,7 @@ A continuación se describen en detalle cómoextraer el certificado que contiene
 
 ![](https://cloud.githubusercontent.com/assets/13959217/9516787/453eb056-4cab-11e5-8808-0a55dbce4771.png)
 
-### 5.3. Internet Explorer
+### 4.3. Internet Explorer
 • Hacer click en el candado de seguridad que aparecer junto al nombre de
 dominio en la barra de direcciones
 
