@@ -51,13 +51,16 @@ Tabla de código de motivo de la retrocesión:
 ## 4. Fichero de fraude confirmado
 El fraude confirmado es la herramienta que tiene el banco emisor para notificar que una operación ha sido objeto de
 fraude (no la ha realizado ni autorizado el titular de la tarjeta).  
-Esta notificación es absolutamente independiente de la existencia de un chargeback previo o posterior, o de si éste se ha cargado al comercio o si se ha representado. Es un método para notificar que la transacción no la ha realizado el titular de la tarjeta, de manera que Visa/MasterCard puedan detectar aquellos comercios que procesan un alto índice de operaciones fraudulentas.  
+Esta notificación es absolutamente independiente de la existencia de un chargeback previo o posterior, o de si éste se ha cargado al comercio o si se ha representado. Es un método para notificar que la transacción no la ha realizado el titular de la tarjeta, de manera que Visa/MasterCard puedan detectar aquellos comercios que procesan un alto índice de operaciones fraudulentas.
+  
 Un índice elevado de fraude confirmado es un indicador de que el comercio está realizando una actividad fraudulenta,
 o bien de que está sufriendo un ataque por parte de compradores ilícitos y no ha implementado los mecanismos necesarios para reducirlo.  
 Si este nivel es muy superior al permitido o se presenta durante varios meses seguidos,
 las marcas de tarjetas exigen la cancelación del contrato con el establecimiento y, en ocasiones, lo sancionan con
-importantes penalizaciones económicas.  
-De la misma forma que en el fichero de chargebacks, MYMOID genera un fichero diario con las operaciones de fraude confirmado que han sido reportadas por las diferentes marcas de tarjetas. Este fichero, igual que el anterior, es únicamente informativo y no tiene datos contables. Su finalidad es informar al establecimiento de aquellas tarjetas con las que se está realizando fraude para que, en consecuencia, su departamento de seguridad se pueda poner en contacto con los clientes afectados, cancelar sus cuentas, añadirlos a sus listas negras o llevar a cabo cualquier otra medida que considere necesaria.  
+importantes penalizaciones económicas.
+ 
+De la misma forma que en el fichero de chargebacks, MYMOID genera un fichero diario con las operaciones de fraude confirmado que han sido reportadas por las diferentes marcas de tarjetas. Este fichero, igual que el anterior, es únicamente informativo y no tiene datos contables. Su finalidad es informar al establecimiento de aquellas tarjetas con las que se está realizando fraude para que, en consecuencia, su departamento de seguridad se pueda poner en contacto con los clientes afectados, cancelar sus cuentas, añadirlos a sus listas negras o llevar a cabo cualquier otra medida que considere necesaria.
+  
 El fichero contiene un único tipo de registro, con los datos separados por el carácter punto y coma (;) y cuyo formato es el siguiente:
 
 ![](https://cloud.githubusercontent.com/assets/13959217/9541987/63e5bf5a-4d6d-11e5-8aa9-6578e56c4a24.png)
