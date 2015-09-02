@@ -117,7 +117,7 @@ A continuación se describen en detalle cómo extraer el certificado que contien
 ![](https://cloud.githubusercontent.com/assets/13959217/9516787/453eb056-4cab-11e5-8808-0a55dbce4771.png)
 
 ### 4.3. Internet Explorer
-* Hacer click en el candado de seguridad que aparecer junto al nombre de
+• Hacer click en el candado de seguridad que aparecer junto al nombre de
 dominio en la barra de direcciones
 
 ![](https://cloud.githubusercontent.com/assets/13959217/9516784/452c08b6-4cab-11e5-9159-439faa1304ad.png)
