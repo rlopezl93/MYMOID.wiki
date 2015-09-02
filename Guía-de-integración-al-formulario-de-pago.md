@@ -27,7 +27,7 @@ URL
 
     protocolo://servidor/tpv/?p={SHORT_CODE}&urlok={URL_OK}&urlko={URL_KO}
 
-Ejemplo Url  
+Ejemplo URL  
 https://api.mymoid.com/tpv/?p=NK3NM3&urlok=http://www.mymoid.com&urlko=http://www.mymoid.com
 
 ## 4. Redirección Final
