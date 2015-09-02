@@ -17,8 +17,8 @@ info@mymoid.com con los siguientes datos:
 
 ### Paso 2: Obtener los códigos para la integración de MYMOID  
 Al completar el formulario de registro se le enviarán, a través de un correo electrónico, los códigos necesarios para la integración:  
-  • Identificador de aplicación    
-  • Clave secreta de aplicación      
+  * Identificador de aplicación    
+  * Clave secreta de aplicación      
 
 ### Paso 3: Integrar el botón en la plantilla del sitio web  
 Añade el siguiente código a la plantilla de tu página web, sustituyendo los valores entre llaves por los datos obtenidos en el paso anterior, además de la información necesaria para realizar el pago.
