@@ -2,6 +2,9 @@
 Versión 1.1 Agosto 2014
 
 ## 1. Introducción
+Este documento describe el proceso aplicado por MYMOID para firmar el contenido de las llamadas de confirmación
+de pago realizadas a las aplicaciones de negocios.  
+
 Al finalizar un proceso de pago, MYMOID realiza una llamada callback a la URL definida durante el proceso de alta
 de aplicación por parte del negocio. Esa llamada contiene los datos de la orden de pago ejecutada, el usuario y la aplicación que realizaron el pago. Para garantizar la autenticidad del contenido de esa llamada y comprobar que no se ha visto modificado en el trayecto, MYMOID aplica un proceso de firma electrónica a los datos más importantes que componen el cuerpo de la llamada. El comercio puede aplicar el proceso descrito en este documento para verificar la
 autenticidad del mensaje.
