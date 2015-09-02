@@ -121,7 +121,7 @@ https://api.mymoid.com/pay/order/62168ceddec16d15f1b15114a75c4c957eae30315f3b816
 
 ### Paso 4: Interceptar el callback 
 
-A parte de la confirmación "online" de la operación de pago, MYMOID realiza una llamada "callback" a la URL que hayas indicado a nuestro equipo de soporte. Esta URL debe poder interpretar los datos del callback y devolver una respuesta con un código de estado HTTP OK (200). La solicitud realizada por MYMOID es un POST. A continuación mostramos dos ejemplos del contenido de la llamada:
+Aparte de la confirmación "online" de la operación de pago, MYMOID realiza una llamada "callback" a la URL que hayas indicado a nuestro equipo de soporte. Esta URL debe poder interpretar los datos del callback y devolver una respuesta con un código de estado HTTP OK (200). La solicitud realizada por MYMOID es un POST. A continuación mostramos dos ejemplos del contenido de la llamada:
 
 **Ejemplo del cuerpo POST de callback, pago realizado con éxito:**  
 
