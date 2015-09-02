@@ -8,8 +8,7 @@ pago.
 ## 2. Procesos
 * **Llamada estándar**
     
-**Paso 1**: Al realizar un pago se dispara el evento por el cual se extrae la información del mismo y se procede a la
-firma de los datos más importantes que luego serán enviados al comercio.
+**Paso 1**: Al realizar un pago se dispara el evento por el cual se extrae la información del mismo y se procede a la firma de los datos más importantes que luego serán enviados al comercio.
 
 **Paso 2**: Una vez realizada la firma de los datos por MYMOID, la información es enviada al comercio a través del
 método "POST" a la URL de destino designada en el momento del registro del mismo.
