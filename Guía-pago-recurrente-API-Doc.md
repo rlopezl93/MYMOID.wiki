@@ -18,16 +18,15 @@ Para implementar este servicio necesitará crear una nueva orden de pago basada 
 https://api.mymoid.com/pay/order/reissue/350596aad1363b1dbbaf4ad7a38ed4d6075bb9497984b92f07ec8e4e55d6b0af
 
 **Llamada**  
-  • Verbo: POST  
-  • URL: [ENDPOINT]  
-  • Entrada: OrderReissue   
-  • Salida: PaymentOrderOutDTO  
+  * Verbo: POST  
+  * URL: [ENDPOINT]  
+  * Entrada: OrderReissue   
+  * Salida: PaymentOrderOutDTO  
 
 Este método tomara las especificaciones para la orden de pago de los argumentos enviados en la llamada. El servidor se encargara de pedir las consideraciones de seguridad necesarias a la plataforma y realizará una nueva orden de pago. Cuando ese proceso haya finalizado, se intentará pagar la orden con la misma configuración que la orden de
 pago inicial. Al no conocer el comercio el id de la nueva orden de pago que se generará, es necesario que este id aparezca en la respuesta de la petición. En caso de que el reissue se haya realizado correctamente, el paymentOrderId de la nueva orden de pago y su estado aparecerán en el apartado “data” de la respuesta json de la petición. Si por el contrario se hubiera producido un error al realizar la operación, estarán en el subapartado params del atributo data de la respuesta. A continuación se muestra una ejemplo de respuesta de la petición para ambos casos:
 
 **Ejemplo de respuesta para un pago recurrente correcto:**
-
 
     {
      "status": true,
@@ -49,7 +48,6 @@ pago inicial. Al no conocer el comercio el id de la nueva orden de pago que se g
 
 
 **Ejemplo de respuesta para un pago recurrente erróneo:**
-
 
     {
      "status": false,
