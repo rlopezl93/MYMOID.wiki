@@ -3,11 +3,10 @@ Versión 1.0
 Agosto 2014
 
 ## 1. Introducción     
-  Esta guía provee una breve explicación técnica de la llamada a la API de MYMOID requerida para realizar la      devolución de una operación previamente ejecutada.
-
+Esta guía provee una breve explicación técnica de la llamada a la API de MYMOID, requerida para realizar la      devolución de una operación previamente ejecutada.
 
 ## 2. Implementación 
- **Paso 5: Realizar una devolución** 
+**Paso 5: Realizar una devolución** 
 
 **Endpoint**
 
