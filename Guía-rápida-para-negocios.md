@@ -116,9 +116,9 @@ Además de la información relativa al pago y los datos propios de tu negocio, e
      …
      data-sandbox="true">
 
-2. Abrir el botón
+1. Abrir el botón
 Para crear una orden de pago y poder continuar con el siguiente paso, hay que introducir el
 siguiente número de teléfono: +34 603368376
 
-3. Completar el pago de forma correcta o incorrecta
+1. Completar el pago de forma correcta o incorrecta
 Una vez introducido el número para pruebas, aparecerá la pantalla de esperando con dos botones en la parte inferior. El botón de “pago OK” completa el pago simulando el proceso que se debería realizar en el móvil del usuario. El botón de “pago KO” simula el proceso como si el usuario hubiera tenido un problema en el momento del pago.
