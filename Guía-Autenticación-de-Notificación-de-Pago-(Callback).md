@@ -41,8 +41,8 @@ Ejemplo de la cadena base con la sección del error:
 
 ## 3. Verificación de la firma
 ### 3.1. Obtención del certificado
-Para verificar la firma, es necesario disponer de la clave pública de MYMOID. Esa clave está disponible en el certificado público de TECHNOactivity. Para obtener el certificado basta con visitar la página web https://api.mymoid.com y extraer el certificado de conexión SSL.  
-El Apéndice I incluye instrucciones detalladas para extraer el certificado digital utilizando distintos
+Para verificar la firma es necesario disponer de la clave pública de MYMOID. Esta clave está disponible en el certificado público de TECHNOactivity. Para obtener el certificado basta con visitar la página web https://api.mymoid.com y extraer el certificado de conexión SSL.  
+El **Apéndice I** incluye instrucciones detalladas para extraer el certificado digital utilizando distintos
 navegadores. Luego debemos extraer la llave publica del certificado mediante consola de la siguiente forma
 “openssl x509 -­pubkey -­noout -­in ‘CERTIFICADO’ > ‘LLAVEPUBLICA’”
 
@@ -76,7 +76,7 @@ pubkey.pem -signature signature-1.sign
 A continuación se describen en detalle cómo extraer el certificado que contiene la clave pública de una página protegida por SSL/TLS.
 
 ### 4.1. Chrome
-* Hacer click en el candado de seguridad que aparecer junto al nombre de dominio en la barra de direcciones
+* Hacer click en el candado de seguridad que aparece junto al nombre de dominio en la barra de direcciones
 
 ![](https://cloud.githubusercontent.com/assets/13959217/9516770/3e7a1a3a-4cab-11e5-9b96-477a50b6cb22.png)
 
@@ -98,7 +98,7 @@ A continuación se describen en detalle cómo extraer el certificado que contien
 ![](https://cloud.githubusercontent.com/assets/13959217/9516774/3e7e8f66-4cab-11e5-9e75-a0d923111d95.png)
 
 ### 4.2. Firefox
-• Hacer click en el candado de seguridad que aparecer junto al nombre de dominio en la barra de direcciones
+• Hacer click en el candado de seguridad que aparece junto al nombre de dominio en la barra de direcciones
 
 ![](https://cloud.githubusercontent.com/assets/13959217/9516773/3e7d78f6-4cab-11e5-9717-fe73c9c9cf44.png)
 
@@ -117,8 +117,7 @@ A continuación se describen en detalle cómo extraer el certificado que contien
 ![](https://cloud.githubusercontent.com/assets/13959217/9516787/453eb056-4cab-11e5-8808-0a55dbce4771.png)
 
 ### 4.3. Internet Explorer
-• Hacer click en el candado de seguridad que aparecer junto al nombre de
-dominio en la barra de direcciones
+• Hacer click en el candado de seguridad que aparece junto al nombre de dominio en la barra de direcciones
 
 ![](https://cloud.githubusercontent.com/assets/13959217/9516784/452c08b6-4cab-11e5-9159-439faa1304ad.png)
 
