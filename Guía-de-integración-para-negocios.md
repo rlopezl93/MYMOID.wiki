@@ -243,13 +243,16 @@ https://api.mymoid.com/pay/order/cancel/
 **@NotNull**    
 **@Max(999999)**
  
-    int amount; // cantidad del pago. Se muestra al usuario. Esta cantidad no debe contener fracciones por tanto las dos ultimas cifras se tratan como decimales; por ejemplo un pago de 49,99€ debería rellenar este campo con 4999.  
+    int amount; // cantidad del pago. Se muestra al usuario. Esta cantidad no debe contener fracciones por tanto las dos ultimas cifras se tratan como decimales; por ejemplo un pago de 49,99€ debería rellenar este campo con 4999.
+  
 **@NotNull**
 
     String currency; // moneda del pago. En estos momentos el único valor aceptado por este campo es EUR
+
 **@NotNull**
 
-     PaymentOrderType payType; // tipo de la orden de pago. (PAY para órdenes que son cobradas al instante y PREAUTH para órdenes que será necesario autorizarlas en un futuro).  
+     PaymentOrderType payType; // tipo de la orden de pago. (PAY para órdenes que son cobradas al instante y PREAUTH para órdenes que será necesario autorizarlas en un futuro). 
+ 
 **@Size(max = 256)**
 
     String payload; // datos adicionales para el negocio. Transparente a MYMOID, se devuelve en el proceso de callback.
