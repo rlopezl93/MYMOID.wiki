@@ -6,7 +6,7 @@ En esta guía te explicamos el detalle de las llamadas al API de MYMOID que comp
 Esta guía asume que has podido registrar tu negocio de forma correcta y dispones de los IDs necesarios para realizar las llamadas (e.g. merchant_id, application_id, application_secret)  
 
 ## 2. Pasos para la integración
-### Paso 0: Preparación de la cabecera para realizar llamadas a la API**
+### Paso 0: Preparación de la cabecera para realizar llamadas a la API
     
 Todas las llamadas a la API que no son públicas, deben llevar una cabecera HTTP específica en todas las peticiones para poder identificar y validar a la aplicación del negocio que realiza las mismas.  
 La cabecera que se debe utilizar es 'Authorization' encargada, por definición, de autenticar las peticiones que existen en curso. El contenido que debe llevar la cabecera se debe formar de la siguiente manera:  
