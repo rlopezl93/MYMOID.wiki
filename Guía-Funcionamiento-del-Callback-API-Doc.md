@@ -38,32 +38,32 @@ aún en la base de datos, si el pago no es encontrado la firma y envío del call
 **Paso 2**: La configuración del envío de callback de error es la misma que para una llamada estándar.
 
 ## 4. Listado de posibles errores recibidos
-Mensaje: Error authenticating paymentMethod.   
-Código: Validator.mymoPay.paymentMethodAuthenticationError
+**Mensaje**: Error authenticating paymentMethod.   
+**Código**: Validator.mymoPay.paymentMethodAuthenticationError
 
-Mensaje: Operation not allowed for external merchant. Trade should contact the processing center to solve the problem.  
-Código: Validator.mymoPay.operationNotAllowedForExternalMerchant.
+**Mensaje**: Operation not allowed for external merchant. Trade should contact the processing center to solve the problem.  
+**Código**: Validator.mymoPay.operationNotAllowedForExternalMerchant.
 
-Mensaje: Gateway system error. Try in a few minutes  
-Código: Validator.mymoPay.gatewayServiceError
+**Mensaje**: Gateway system error. Try in a few minutes  
+**Código**: Validator.mymoPay.gatewayServiceError
 
-Mensaje: This payment method has expired  
-Código: Validator.mymoPay.paymentMethodExpired
+**Mensaje**: This payment method has expired  
+**Código**: Validator.mymoPay.paymentMethodExpired
 
-Mensaje: Amount too small for this transaction  
-Código: Validator.mymoPay.amountTooSmall
+**Mensaje**: Amount too small for this transaction  
+**Código**: Validator.mymoPay.amountTooSmall
 
-Mensaje: Invalid card number  
-Código: Validator.invalidCardNumber
+**Mensaje**: Invalid card number  
+**Código**: Validator.invalidCardNumber
 
-Mensaje: Error authenticating paymentMethod  
-Código: Validator.mymoPay.paymentMethodAuthenticationError
+**Mensaje**: Error authenticating paymentMethod  
+**Código**: Validator.mymoPay.paymentMethodAuthenticationError
 
-Mensaje: Operation not allowed for this payment method, use another  
-Código: Validator.mymoPay.paymentMethodNotValid
+**Mensaje**: Operation not allowed for this payment method, use another  
+**Código**: Validator.mymoPay.paymentMethodNotValid
 
-Mensaje: Payment order is not available  
-Código: Validator.mymoPay.paymentOrderUnavailable
+**Mensaje**: Payment order is not available  
+**Código**: Validator.mymoPay.paymentOrderUnavailable
 
-Mensaje: We cannot process payment because a problem on Gateway  
-Código: Validator.mymoPay.gatewayError
+**Mensaje**: We cannot process payment because a problem on Gateway  
+**Código**: Validator.mymoPay.gatewayError
