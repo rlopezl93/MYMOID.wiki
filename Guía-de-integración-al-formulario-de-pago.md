@@ -37,11 +37,11 @@ https://api.mymoid.com/tpv/?p=NK3NM3&urlok=http://www.mymoid.com&urlko=http://ww
  
 Al terminar el proceso de pago se redireccionará automáticamente a la pagina de pago correcto o incorrecto de MYMOID, donde se vera un botón con el texto “Continuar” el cual nos enviara a la url definida en el parámetro enviado llamado “urlok” en caso de pago correcto o “urlko” en caso contrario.
   
-**Ejemplo pago incorrecto**
+**Ejemplo pago incorrecto:**
   
 ![](https://cloud.githubusercontent.com/assets/13959217/9516932/5e1b603c-4cac-11e5-8054-323cdf6276bc.png)  
   
-**Ejemplo pago realizado**
+**Ejemplo pago realizado:**
   
 ![](https://cloud.githubusercontent.com/assets/13959217/9516930/5e182ed0-4cac-11e5-92f2-5fe254605598.png)
 
@@ -53,11 +53,11 @@ Al terminar el proceso de pago se redireccionará automáticamente a la pagina d
 Al terminar el proceso de pago se enviara automáticamente a la pagina de pago correcto o incorrecto de MYMOID, donde
 terminara el flujo de redirección de MYMOID.
 
-**Ejemplo pago incorrecto**
+**Ejemplo pago incorrecto:**
 
 ![](https://cloud.githubusercontent.com/assets/13959217/9516931/5e18f4aa-4cac-11e5-9c24-cb7e9033bb79.png)
 
-**Ejemplo pago realizado**
+**Ejemplo pago realizado:**
 
 ![](https://cloud.githubusercontent.com/assets/13959217/9516933/5e1d1c2e-4cac-11e5-9b5f-2ae0d5333d09.png)
 
