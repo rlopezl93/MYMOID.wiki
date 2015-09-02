@@ -39,32 +39,32 @@ aun en la base de datos, si el pago no es encontrado la firma y envío del callb
 **Paso 2**: La configuración del envío de callback de error es la misma que para una llamada estándar.
 
 ## 4. Listado de posibles errores recibidos
-mensaje: Error authenticating paymentMethod. 
+mensaje: Error authenticating paymentMethod.   
 código: Validator.mymoPay.paymentMethodAuthenticationError
 
-mensaje: Operation not allowed for external merchant. Trade should contact the processing center to solve the problem.
+mensaje: Operation not allowed for external merchant. Trade should contact the processing center to solve the problem.  
 código: Validator.mymoPay.operationNotAllowedForExternalMerchant.
 
-mensaje: Gateway system error. Try in a few minutes
+mensaje: Gateway system error. Try in a few minutes  
 código: Validator.mymoPay.gatewayServiceError
 
-mensaje: This payment method has expired
+mensaje: This payment method has expired  
 código: Validator.mymoPay.paymentMethodExpired
 
-mensaje: Amount too small for this transaction
+mensaje: Amount too small for this transaction  
 código: Validator.mymoPay.amountTooSmall
 
-mensaje:Invalid card number
+mensaje:Invalid card number  
 código: Validator.invalidCardNumber
 
-mensaje:Error authenticating paymentMethod
+mensaje:Error authenticating paymentMethod  
 código: Validator.mymoPay.paymentMethodAuthenticationError
 
-mensaje:Operation not allowed for this payment method, useanother
+mensaje:Operation not allowed for this payment method, use another  
 código: Validator.mymoPay.paymentMethodNotValid
 
-mensaje: payment order is not available
+mensaje: payment order is not available  
 código: Validator.mymoPay.paymentOrderUnavailable
 
-mensaje: We cannot process payment because a problem on Gateway
+mensaje: We cannot process payment because a problem on Gateway  
 código: Validator.mymoPay.gatewayError
