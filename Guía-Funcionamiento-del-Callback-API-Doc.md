@@ -19,7 +19,7 @@ método ‘Post’ a la URL de destino designada en el momento del registro del 
     
 **Paso 1**: En el momento en que se intenta realizar el pago y este es denegado se dispara el evento al igual que en una
 llamada estándar con la diferencia que en este caso el mensaje y el código del error son incluidos en la firma
-realizada por MYMOID (ver listado de errores en "[Guía códigos de error MYMOID](https://github.com/rlop03/MYMOID/wiki/C%C3%B3digos-de-error-MYMOID-API-Doc)")
+realizada por MYMOID (ver listado de errores en "[Guía códigos de error MYMOID](https://github.com/rlop03/MYMOID/wiki/C%C3%B3digos-de-error-MYMOID-API-Doc)").
 
 **Paso 2**: El método de envío es el mismo que en la llamada estándar.
 
@@ -29,8 +29,7 @@ realizada por MYMOID (ver listado de errores en "[Guía códigos de error MYMOID
 **Paso 1**: MYMOID tiene establecida una política de tres intentos en el caso de que el pago realizado no se encuentre
 aun en la base de datos, si el pago no es encontrado la firma y envío del callback no es realizado.  
 
-**Paso 2**: Una vez realizada la firma correspondiente de los datos el callback es enviado. En caso de que la respuesta
-del servidor externo (Cliente) sea distinta a ‘status -­ 200’ MYMOID es notificado y el proceso es terminado; si no es posible realizar el método de envío por parte de MYMOID este es almacenado en cola de envío, para ser enviado cuando el funcionamiento correcto de MYMOID sea restablecido.
+**Paso 2**: Una vez realizada la firma correspondiente de los datos el callback es enviado. En caso de que la respuesta del servidor externo (Cliente) sea distinta a ‘status = 200’ MYMOID es notificado y el proceso es terminado; si no es posible realizar el método de envío por parte de MYMOID este es almacenado en cola de envío, para ser enviado cuando el funcionamiento correcto de MYMOID sea restablecido.
 
 
 * **Llamada de error**
