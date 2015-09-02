@@ -2,7 +2,7 @@
 Versión 1.3 Agosto 2014
 
 ## 1. Introducción  
-En esta guía te explicamos el detalle de las llamadas al API de MYMOID que componen el proceso de pago. Este documento contiene información técnica. Si lo que buscas es la forma más rápida de incorporar MYMOID a tu e-commerce y comenzar a aceptar pagos revisa la “[Guía rápida para negocios](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-r%C3%A1pida-para-negocios)”.
+En esta guía te explicamos el detalle de las llamadas a la API de MYMOID que componen el proceso de pago. Este documento contiene información técnica. Si lo que buscas es la forma más rápida de incorporar MYMOID a tu e-commerce y comenzar a aceptar pagos revisa la “[Guía rápida para negocios](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-r%C3%A1pida-para-negocios)”.
   
 Esta guía asume que has podido registrar tu negocio de forma correcta y dispones de los IDs necesarios para realizar las llamadas (e.g. merchant_id, application_id, application_secret)  
 
@@ -10,7 +10,7 @@ Esta guía asume que has podido registrar tu negocio de forma correcta y dispone
 ### Paso 0: Preparación de la cabecera para realizar llamadas a la API
     
 Todas las llamadas a la API que no son públicas deben llevar una cabecera HTTP específica en todas las peticiones para poder identificar y validar a la aplicación del negocio que realiza las mismas.  
-La cabecera que se debe utilizar es 'Authorization', encargada, por definición, de autenticar las peticiones que existen en curso. El contenido que debe llevar la cabecera se debe formar de la siguiente manera:  
+La cabecera que se debe utilizar es 'Authorization' encargada, por definición, de autenticar las peticiones que existen en curso. El contenido que debe llevar la cabecera se debe formar de la siguiente manera:  
 
     'Basic ' + Base64( 'ID de aplicación' + ':' + 'Clave secreta de aplicación')
 
@@ -238,7 +238,8 @@ https://api.mymoid.com/pay/order/cancel/
     String reference; // referencia interna de negocio. Se muestra al usuario.  
 **@NotNull**
  
-    String concept; // concepto del pago. Se muestra al usuario.  
+    String concept; // concepto del pago. Se muestra al usuario.
+ 
 **@NotNull**    
 **@Max(999999)**
  
