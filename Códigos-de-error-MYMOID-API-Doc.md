@@ -13,7 +13,7 @@ de MYMOID.
  
        UNKNOWN(-1)
 
-**1.** All OK  
+**1. All OK**  
 
        OK(0)
 
