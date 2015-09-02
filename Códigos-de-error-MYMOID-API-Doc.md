@@ -5,9 +5,7 @@ Agosto 2014
 ## 1. Introducción
 Esta guía provee información detallada acerca de los posibles errores recibidos en las respuestas del servidor de MYMOID.  
 
-Tanto como en los mensajes de error como en los de respuesta estándar, MYMOID envía un código para verificar que la operación/acción ha sido ejecutada correctamente. 
-
-A continuación detallamos los posibles códigos a recibir de parte de MYMOID.
+Tanto como en los mensajes de error como en los de respuesta estándar, MYMOID envía un código para verificar que la operación/acción ha sido ejecutada correctamente. A continuación detallamos los posibles códigos a recibir de parte de MYMOID.
 
 
 ## 2. Listado de Errores
