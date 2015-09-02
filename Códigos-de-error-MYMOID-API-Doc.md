@@ -9,7 +9,7 @@ de MYMOID.
 
 
 ## 2. Listado de Errores
-1. **Unknown exception** 
+**1.** **Unknown exception** 
  
        UNKNOWN(-1)
 
