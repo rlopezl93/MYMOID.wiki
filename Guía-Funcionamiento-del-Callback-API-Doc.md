@@ -1,4 +1,4 @@
-Guía Funcionamiento del Callback API Doc.
+# Guía Funcionamiento del Callback API Doc.
 Versión 1.0 Agosto 2014
 
 ## 1. Introducción
