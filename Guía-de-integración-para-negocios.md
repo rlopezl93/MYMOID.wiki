@@ -1,4 +1,4 @@
-# Guía de integración para negocios
+# Guía de integración avanzada para negocios
 Versión 1.3 Agosto 2014
 
 ## 1. Introducción  
