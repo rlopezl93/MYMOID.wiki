@@ -1,4 +1,4 @@
-# Guía de Documentación.
+# Guía de Documentación
 Versión 1.0 Abril 2015
 
 ## 1. Introducción
