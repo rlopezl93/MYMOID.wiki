@@ -54,16 +54,16 @@ código: Validator.mymoPay.paymentMethodExpired
 mensaje: Amount too small for this transaction  
 código: Validator.mymoPay.amountTooSmall
 
-mensaje:Invalid card number  
+mensaje: Invalid card number  
 código: Validator.invalidCardNumber
 
-mensaje:Error authenticating paymentMethod  
+mensaje: Error authenticating paymentMethod  
 código: Validator.mymoPay.paymentMethodAuthenticationError
 
-mensaje:Operation not allowed for this payment method, use another  
+mensaje: Operation not allowed for this payment method, use another  
 código: Validator.mymoPay.paymentMethodNotValid
 
-mensaje: payment order is not available  
+mensaje: Payment order is not available  
 código: Validator.mymoPay.paymentOrderUnavailable
 
 mensaje: We cannot process payment because a problem on Gateway  
