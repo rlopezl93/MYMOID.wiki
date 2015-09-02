@@ -12,7 +12,7 @@ pago.
 firma de los datos más importantes que luego serán enviados al comercio.
 
 **Paso 2**: Una vez realizada la firma de los datos por MYMOID, la información es enviada al comercio a través del
-método ‘Post’ a la URL de destino designada en el momento del registro del mismo.
+método "POST" a la URL de destino designada en el momento del registro del mismo.
 
 
 * **Llamada de error**
