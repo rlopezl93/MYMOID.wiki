@@ -6,7 +6,7 @@ Versión 1.3 Enero 2014
 
 ## 2. Pasos para la integración
 
-### 2.1. Paso 1: Registrarse como negocio en MYMOID  
+### Paso 1: Registrarse como negocio en MYMOID  
 Si aún no has realizado el registro como negocio en la web de MYMOID, escribe a
 info@mymoid.com con los siguientes datos:   
   * Nombre de la empresa    
@@ -15,12 +15,12 @@ info@mymoid.com con los siguientes datos:
   * Correo electrónico    
   * Teléfono   
 
-### 2.2. Paso 2: Obtener los códigos para la integración de MYMOID  
+### Paso 2: Obtener los códigos para la integración de MYMOID  
 Al completar el formulario de registro se le enviarán, a través de un correo electrónico, los códigos necesarios para la integración:  
   • Identificador de aplicación    
   • Clave secreta de aplicación      
 
-### 2.3. Paso 3: Integrar el botón en la plantilla del sitio web  
+### Paso 3: Integrar el botón en la plantilla del sitio web  
 Añade el siguiente código a la plantilla de tu página web, sustituyendo los valores entre llaves por los datos obtenidos en el paso anterior, además de la información necesaria para realizar el pago.
 
     <form action="" method="POST">
@@ -48,7 +48,7 @@ Campos a configurar en el botón:
   • Url de pago completado (Opcional): Página de destino a la que se redirige la web cuando el pago ha sido completado.  
   • Sandbox (Opcional): Activa el modo de prueba del botón.  
 
-### 2.4. Paso 4: Recibir notificaciones de compras realizadas  
+### Paso 4: Recibir notificaciones de compras realizadas  
 Se enviará una notificación de cada compra que realicen tus clientes con MYMOID al correo electrónico que nos facilitaste en el formulario de registro de negocios.
 Sin embargo, también se puede hacer mediante otro proceso conocido como "Llamada
 HTTP asíncrona".
