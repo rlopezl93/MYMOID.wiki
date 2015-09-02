@@ -2,7 +2,8 @@
 Versión 1.0 Septiembre 2014
 
 ## 1. Introducción
-Este documento describe el conjunto de ficheros que permite al comercio conocer el estado de sus operaciones de forma global y realizar procesos internos de validación y conciliación.  
+Este documento describe el conjunto de ficheros que permite al comercio conocer el estado de sus operaciones de forma global y realizar procesos internos de validación y conciliación.
+  
 MYMOID ha creado un sistema de ficheros con información sobre la operativa de tarjetas de crédito y débito realizada
 en los comercios. Se trata de los siguientes tipos de ficheros:  
 * Fichero de operaciones  
