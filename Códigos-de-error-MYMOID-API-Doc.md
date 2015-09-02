@@ -9,11 +9,11 @@ de MYMOID.
 
 
 ## 2. Listado de Errores
-**1.** **Unknown exception** 
+**1. **Unknown exception** **
  
        UNKNOWN(-1)
 
-**1.** **All OK**  
+**1. **All OK** **  
 
        OK(0)
 
