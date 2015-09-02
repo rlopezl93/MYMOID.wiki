@@ -8,12 +8,12 @@ Esta guía asume que has podido registrar tu negocio de forma correcta y dispone
 ## 2. Pasos para la integración
 ### Paso 0: Preparación de la cabecera para realizar llamadas a la API
     
-Todas las llamadas a la API que no son públicas, deben llevar una cabecera HTTP específica en todas las peticiones para poder identificar y validar a la aplicación del negocio que realiza las mismas.  
-La cabecera que se debe utilizar es 'Authorization' encargada, por definición, de autenticar las peticiones que existen en curso. El contenido que debe llevar la cabecera se debe formar de la siguiente manera:  
+Todas las llamadas a la API que no son públicas deben llevar una cabecera HTTP específica en todas las peticiones para poder identificar y validar a la aplicación del negocio que realiza las mismas.  
+La cabecera que se debe utilizar es 'Authorization', encargada, por definición, de autenticar las peticiones que existen en curso. El contenido que debe llevar la cabecera se debe formar de la siguiente manera:  
 
     'Basic ' + Base64( 'ID de aplicación' + ':' + 'Clave secreta de aplicación')
 
-En primer lugar se debe concatenar el ID de aplicación, seguido del símbolo ':' y seguido de la clave secreta de aplicación. Esto lo convertimos a Base64 y el resultado lo concatenamos a continuación del texto 'Basic '.
+En primer lugar se debe concatenar el ID de aplicación, seguido del símbolo ':' y seguido de la clave secreta de aplicación. Esto lo convertimos a Base64 y el resultado lo concatenamos a continuación del texto 'Basic'.
 
 ### Paso 1: Creación de órdenes de pago
 
@@ -28,7 +28,8 @@ https://api.mymoid.com/views/button/order
   • Verbo: POST  
   • URL: [ENDPOINT]  
   • Entrada: OrderDTO  
-  • Salida: PaymentOrderOutDTO  
+  • Salida: PaymentOrderOutDTO
+  
 Mediante esta llamada puedes crear ordenes de pago que estarán inmediatamente listas para su ejecución.  
   
 **Ejemplo**  
