@@ -27,7 +27,7 @@ realizada por MYMOID (ver listado de errores en "[Guía códigos de error MYMOID
 * **Llamada estándar**
     
 **Paso 1**: MYMOID tiene establecida una política de tres intentos en el caso de que el pago realizado no se encuentre
-aÚn en la base de datos, si el pago no es encontrado la firma y envío del callback no es realizado.  
+aún en la base de datos, si el pago no es encontrado la firma y envío del callback no es realizado.  
 
 **Paso 2**: Una vez realizada la firma correspondiente de los datos el callback es enviado. En caso de que la respuesta del servidor externo (Cliente) sea distinta a ‘status = 200’ MYMOID es notificado y el proceso es terminado; si no es posible realizar el método de envío por parte de MYMOID este es almacenado en cola de envío, para ser enviado cuando el funcionamiento correcto de MYMOID sea restablecido.
 
