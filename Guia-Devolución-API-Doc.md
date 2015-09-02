@@ -20,7 +20,7 @@ https://api.mymoid.com/pay/order/refund/12638b9e0dbfbd51ae8469c07bb2d8399df19936
   * Verbo: PUT    
   * URL: [ENDPOINT]    
   * Entrada: Identificador de la orden de pago    
-  * Salida: : PaymentOrderDTO    
+  * Salida: : PaymentOrderDTO      
 
 
 **Ejemplo de respuesta:**
