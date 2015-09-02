@@ -13,7 +13,7 @@ En esta guía veremos la serie de pasos a seguir para integrar el formulario de 
 La generación de una orden de pago consiste en “preparar” una orden que será enviada al usuario, a través de diversos métodos disponibles en la plataforma de MYMOID, para que este pueda realizar el pago requerido en la orden,
 es decir, un pago en la plataforma siempre tendrá relacionado una orden de pago.
 En este apartado interactuaremos con la plataforma mediante llamadas https, para esto necesitaremos referirnos a la
-documentación de “[Guía de integración avanzada](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-de-integraci%C3%B3n-para-negocios)” donde encontraremos la configuración y “llamadas” necesarias para
+documentación de “[Guía de integración avanzada para negocios](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-de-integraci%C3%B3n-para-negocios)” donde encontraremos la configuración y “llamadas” necesarias para
 la correcta interacción con nuestra plataforma.
 
 1. **Cargar el formulario de pago**  
@@ -24,7 +24,7 @@ En este caso para integrar el formulario de pago en su web necesitara dirigirse 
 
 1. **Personalización formulario de pago**  
 Opcionalmente podemos optar por personalizar el formulario de pago en el cual cargamos las ordenes a los usuarios,
-para esto debemos ponernos en contacto con el departamento comercial y referirnos a la documentación “[Personalización TPV](https://github.com/rlop03/MYMOID/wiki/Guia-personalizaci%C3%B3n-web-TPV)” donde encontraremos los requisitos necesarios para poder personalizar el Formulario de pago.
+para esto debemos ponernos en contacto con el departamento comercial y referirnos a la documentación “[Guía de personalización TPV](https://github.com/rlop03/MYMOID/wiki/Guia-personalizaci%C3%B3n-web-TPV)” donde encontraremos los requisitos necesarios para poder personalizar el Formulario de pago.
 
 1. **Respuesta de la plataforma**  
 Luego de realizar un pago de forma correcta la plataforma nos enviara una notificación llamada “callback” a través
@@ -33,7 +33,7 @@ correctamente, para configurar estas llamadas necesitaremos la documentación �
 
 1. **Comprobar la respuesta de la plataforma**  
 La respuesta recibida de la plataforma contendrá una firma, hecha por la misma, para poder autenticar la veracidad
-de los datos mas importantes recibidos en el “callback”, en caso de querer comprobar dicha notificación debemos hacer uso de la documentación “[Guía de autenticación de notificación de pago](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-Autenticaci%C3%B3n-de-Notificaci%C3%B3n-de-Pago-(Callback))” donde encontraremos la información
+de los datos mas importantes recibidos en el “callback”, en caso de querer comprobar dicha notificación debemos hacer uso de la documentación “[Guía de autenticación de notificación de pago (Callback)](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-Autenticaci%C3%B3n-de-Notificaci%C3%B3n-de-Pago-(Callback))” donde encontraremos la información
 necesaria.
 
 1. **Posibles errores de plataforma**  
@@ -56,7 +56,7 @@ En esta guía veremos la documentación necesaria para realizar una integración
 1. **Configuración del pago**  
 En el proceso de compra, la generación de la orden de pago y el envío de la misma al usuario serán realizados a
 través de llamadas https a la plataforma de MYMOID.
-Para dicha integración nos referiremos a la documentación “[Guía de integración avanzada](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-de-integraci%C3%B3n-para-negocios)” donde encontraremos la serie de pasos y llamadas para realizar la compra.
+Para dicha integración nos referiremos a la documentación “[Guía de integración avanzada para negocios](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-de-integraci%C3%B3n-para-negocios)” donde encontraremos la serie de pasos y llamadas para realizar la compra.
 
 1. **Respuesta de la plataforma**  
 Luego de realizar un pago de forma correcta la plataforma nos enviara una notificación llamada “callback” a través
@@ -66,7 +66,7 @@ correctamente, para configurar estas llamadas necesitaremos la documentación �
 1. **Comprobar la respuesta de la plataforma**  
 La respuesta recibida de la plataforma contendrá una firma, hecha por la misma, para poder autenticar la veracidad
 de los datos más importantes recibidos en el “callback”, en caso de querer comprobar dicha notificación debemos
-hacer uso de la documentación “[Guía de autenticación de notificación de pago](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-Autenticaci%C3%B3n-de-Notificaci%C3%B3n-de-Pago-(Callback))” donde encontraremos la información
+hacer uso de la documentación “[Guía de autenticación de notificación de pago (Callback)](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-Autenticaci%C3%B3n-de-Notificaci%C3%B3n-de-Pago-(Callback))” donde encontraremos la información
 necesaria.
 
 1. **Proceso de devolución**    
