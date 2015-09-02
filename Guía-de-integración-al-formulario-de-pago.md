@@ -6,7 +6,7 @@ Esta guía provee una breve explicación técnica de los pasos a seguir para la 
 tarjeta, incluyendo o no los parámetros de redirección final de la web.
 
 ## 2. Integración formulario de tarjeta
-Consultar la Documentación “[Guía de integración avanzada](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-de-integraci%C3%B3n-para-negocios)” para saber las llamadas a la api necesarias.
+Consultar la documentación “[Guía de integración avanzada](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-de-integraci%C3%B3n-para-negocios)” para saber las llamadas a la api necesarias.
 
 ## 3. Redirección al formulario de tarjeta
 Una vez generada la orden de pago, la respuesta del servidor contara con un Código corto de identificación de la misma (SHORT CODE), el cual utilizaremos para redirigir al usuario a la pantalla del formulario de tarjeta.
