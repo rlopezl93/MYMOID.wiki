@@ -92,14 +92,13 @@ Si quieres puedes consultar activamente el estado de la orden de pago para ver s
 **Ejemplo:**  
 https://api.mymoid.com/pay/order/62168ceddec16d15f1b15114a75c4c957eae30315f3b81615da52a790736c9f1
 
-**Llamada**  
-  • Verbo: GET  
-  • URL: [ENDPOINT]/{paymentOrderId}  
-  • Entrada: identificador de la orden de pago  
-  • Salida: PaymentOrderOutDTO  
+**Llamada**    
+  * Verbo: GET  
+  * URL: [ENDPOINT]/{paymentOrderId}  
+  * Entrada: identificador de la orden de pago  
+  * Salida: PaymentOrderOutDTO  
 
 **Ejemplo de respuesta**
-
 
     {
      "status": true,
@@ -125,7 +124,6 @@ A parte de la confirmación "online" de la operación de pago, MYMOID realiza un
 
 **Ejemplo del cuerpo POST de callback, pago realizado con éxito:**  
 
-
     {
      user: {
      publicId:"2516494bc7db56913a1b8970e9d0b4a08065206fa34c2be772c1a26adc681169",
@@ -147,7 +145,6 @@ A parte de la confirmación "online" de la operación de pago, MYMOID realiza un
      }
 
 **Ejemplo del cuerpo POST de callback, pago fallido (tarjeta rechazada por el banco):**
-
 
     {
      "user": {
@@ -210,13 +207,12 @@ Cancelar una orden de pago
 https://api.mymoid.com/pay/order/cancel/  
 
 **Llamada**  
-  • Verbo: PUT
-  • URL: [ENDPOINT]/{paymentOrderId}
-  • Entrada:
-  • Salida: PaymentOrderOutDTO
+  * Verbo: PUT
+  * URL: [ENDPOINT]/{paymentOrderId}
+  * Entrada:
+  * Salida: PaymentOrderOutDTO
 
 **Ejemplo de respuesta**
-
 
     {
      "status": true,
