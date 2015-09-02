@@ -29,11 +29,13 @@ El fichero contiene un único tipo de registro, con los datos separados por el c
 
 ## 3. Fichero de retrocesiones
 Las retrocesiones de operaciones (chargebacks) son el instrumento que tiene el titular de la tarjeta para solicitar,
-a través de su entidad financiera (banco emisor), la devolución del importe de dicha compra. Estas retrocesiones se han de ajustar a las normativas de la correspondiente marca de tarjeta (Visa o MasterCard).   
+a través de su entidad financiera (banco emisor), la devolución del importe de dicha compra. Estas retrocesiones se han de ajustar a las normativas de la correspondiente marca de tarjeta (Visa o MasterCard).
+   
 MYMOID verifica la adecuación de los chargebacks recibidos a dichas reglas, representando directamente al banco
 emisor aquellas retrocesiones que considera que no se ajustan a derecho y cargando en la cuenta del comercio las
 que procedan. En algunos casos puede ser necesario para MYMOID solicitar al establecimiento documentación, ya sea para evaluar la posibilidad de realizar una representación o para documentar dicha representación, y así tener más
-posibilidades de éxito.  
+posibilidades de éxito.
+ 
 MYMOID informa de los chargebacks recibidos, sean cargados en cuenta o no, para que el establecimiento conozca
 aquellos clientes que están solicitando retrocesiones. De esta manera el departamento de seguridad del comercio se
 podrá poner en contacto con ellos, cancelar sus suscripciones, añadirlos a sus listas negras, o llevar a cabo cualquier otra medida que considere necesaria. Este fichero, por tanto, no tiene carácter contable, tan solo informativo.
@@ -68,10 +70,12 @@ El fichero contiene un único tipo de registro, con los datos separados por el c
 
 ## 5. Fichero de peticiones de documentación
 La solicitud de documentación es una opción que tiene el titular de la tarjeta y el banco emisor para comprobar la bondad de una operación, ya sea porque no recuerda la compra, porque no la reconoce o por cualquier otro motivo que
-considere.  
+considere.
+ 
 Toda persona que realice una compra (presencial o no) mediante una tarjeta financiera tiene derecho a realizar una
 solicitud al comercio de la documentación que justifica el pago. Esta solicitud se debe normalmente a que el
-propietario de la tarjeta no se acuerda de la operación, o quiere tener más datos dela misma, o bien argumenta no haber realizado la operación y pretende devolverla. En algunos casos es porque no relaciona el nombre del comercio con la página web en la que realizó la operación.  
+propietario de la tarjeta no se acuerda de la operación, o quiere tener más datos dela misma, o bien argumenta no haber realizado la operación y pretende devolverla. En algunos casos es porque no relaciona el nombre del comercio con la página web en la que realizó la operación.
+  
 Esta documentación se solicita para realizar la defensa o representación de una operación, y deberá ser proporcionada obligatoriamente si se quiere evitar la retrocesión. El comercio está obligado a presentarla dentro de
 un plazo de siete días hábiles.
 
