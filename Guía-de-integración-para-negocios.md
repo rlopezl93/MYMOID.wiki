@@ -25,17 +25,16 @@ En primer lugar se debe concatenar el ID de aplicación, seguido del símbolo ':
 https://api.mymoid.com/views/button/order  
 
 **Llamada**  
-  • Verbo: POST  
-  • URL: [ENDPOINT]  
-  • Entrada: OrderDTO  
-  • Salida: PaymentOrderOutDTO
+  * Verbo: POST  
+  * URL: [ENDPOINT]  
+  * Entrada: OrderDTO  
+  * Salida: PaymentOrderOutDTO
   
 Mediante esta llamada puedes crear ordenes de pago que estarán inmediatamente listas para su ejecución.  
   
 **Ejemplo**  
 
 Cuerpo de la solicitud POST para crear una orden de pago sin preautorización:
-
 
     {
      "currency": "EUR",
