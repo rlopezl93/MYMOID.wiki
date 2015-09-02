@@ -27,7 +27,7 @@ realizada por MYMOID (ver listado de errores en "[Guía códigos de error MYMOID
 * **Llamada estándar**
     
 **Paso 1**: MYMOID tiene establecida una política de tres intentos en el caso de que el pago realizado no se encuentre
-aun en la base de datos, si el pago no es encontrado la firma y envío del callback no es realizado.  
+aÚn en la base de datos, si el pago no es encontrado la firma y envío del callback no es realizado.  
 
 **Paso 2**: Una vez realizada la firma correspondiente de los datos el callback es enviado. En caso de que la respuesta del servidor externo (Cliente) sea distinta a ‘status = 200’ MYMOID es notificado y el proceso es terminado; si no es posible realizar el método de envío por parte de MYMOID este es almacenado en cola de envío, para ser enviado cuando el funcionamiento correcto de MYMOID sea restablecido.
 
@@ -39,32 +39,32 @@ aun en la base de datos, si el pago no es encontrado la firma y envío del callb
 **Paso 2**: La configuración del envío de callback de error es la misma que para una llamada estándar.
 
 ## 4. Listado de posibles errores recibidos
-mensaje: Error authenticating paymentMethod.   
-código: Validator.mymoPay.paymentMethodAuthenticationError
+Mensaje: Error authenticating paymentMethod.   
+Código: Validator.mymoPay.paymentMethodAuthenticationError
 
-mensaje: Operation not allowed for external merchant. Trade should contact the processing center to solve the problem.  
-código: Validator.mymoPay.operationNotAllowedForExternalMerchant.
+Mensaje: Operation not allowed for external merchant. Trade should contact the processing center to solve the problem.  
+Código: Validator.mymoPay.operationNotAllowedForExternalMerchant.
 
-mensaje: Gateway system error. Try in a few minutes  
-código: Validator.mymoPay.gatewayServiceError
+Mensaje: Gateway system error. Try in a few minutes  
+Código: Validator.mymoPay.gatewayServiceError
 
-mensaje: This payment method has expired  
-código: Validator.mymoPay.paymentMethodExpired
+Mensaje: This payment method has expired  
+Código: Validator.mymoPay.paymentMethodExpired
 
-mensaje: Amount too small for this transaction  
-código: Validator.mymoPay.amountTooSmall
+Mensaje: Amount too small for this transaction  
+Código: Validator.mymoPay.amountTooSmall
 
-mensaje: Invalid card number  
-código: Validator.invalidCardNumber
+Mensaje: Invalid card number  
+Código: Validator.invalidCardNumber
 
-mensaje: Error authenticating paymentMethod  
-código: Validator.mymoPay.paymentMethodAuthenticationError
+Mensaje: Error authenticating paymentMethod  
+Código: Validator.mymoPay.paymentMethodAuthenticationError
 
-mensaje: Operation not allowed for this payment method, use another  
-código: Validator.mymoPay.paymentMethodNotValid
+Mensaje: Operation not allowed for this payment method, use another  
+Código: Validator.mymoPay.paymentMethodNotValid
 
-mensaje: Payment order is not available  
-código: Validator.mymoPay.paymentOrderUnavailable
+Mensaje: Payment order is not available  
+Código: Validator.mymoPay.paymentOrderUnavailable
 
-mensaje: We cannot process payment because a problem on Gateway  
-código: Validator.mymoPay.gatewayError
+Mensaje: We cannot process payment because a problem on Gateway  
+Código: Validator.mymoPay.gatewayError
