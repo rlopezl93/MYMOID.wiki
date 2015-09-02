@@ -47,7 +47,6 @@ Cuerpo de la solicitud POST para crear una orden de pago sin preautorización:
 La respuesta del servicio:  
 Nota: contiene los campos pertenecientes al formato estándar de respuesta del API.
 
-
     {
      "status": true,
      "code": 0,
@@ -73,12 +72,13 @@ Envío de una notificación push al dispositivo del usuario.
 **Ejemplo:** https://api.mymoid.com/views/button/order/bb139e49f8431baf3f0a73abba48e50626a68de7907a77f9d5567181d674dd6d/push/+34777777777
 
 **Llamada**  
-  • Verbo: PUT  
-  • URL: [ENDPOINT]  
-  • Entrada:  
-  • Salida:  
+  * Verbo: PUT  
+  * URL: [ENDPOINT]  
+  * Entrada:  
+  * Salida:  
 
-**Ejemplo de respuesta**
+**Ejemplo de respuesta**  
+
     {
     }
 
