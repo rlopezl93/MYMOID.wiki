@@ -17,8 +17,8 @@ autenticidad del mensaje.
 ## 3. Procedimiento de firma
 MYMOID utiliza el esquema de clave pública RSA para firmar digitalmente el contenido de la llamada. Para ello se parte de una cadena de datos al que se aplica el:
 
-    `Algoritmo de firma SHA-256 con codificación RSA como viene definido 
-     en el “OSI Interoperability Workshop”, utilizando las convenciones de rellenado PKCS #1.`
+     Algoritmo de firma SHA-256 con codificación RSA como viene definido 
+     en el “OSI Interoperability Workshop”, utilizando las convenciones de rellenado PKCS #1.
 
 La firma resultante se codifica en BASE64 y se incluye en la llamada.
 
