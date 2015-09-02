@@ -19,7 +19,7 @@ método ‘Post’ a la URL de destino designada en el momento del registro del 
     
 **Paso 1**: En el momento en que se intenta realizar el pago y este es denegado se dispara el evento al igual que en una
 llamada estándar con la diferencia que en este caso el mensaje y el código del error son incluidos en la firma
-realizada por MYMOID. Listado de errores *1
+realizada por MYMOID (ver listado de errores en "[Guía códigos de error MYMOID](https://github.com/rlop03/MYMOID/wiki/C%C3%B3digos-de-error-MYMOID-API-Doc)")
 
 **Paso 2**: El método de envío es el mismo que en la llamada estándar.
 
