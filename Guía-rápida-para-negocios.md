@@ -58,7 +58,7 @@ Una vez que que hayamos verificado que el pago se ha realizado, realizaremos una
 HTTP asíncrona de tipo POST a la url de callback que envíes a nuestro departamento de
 soporte. Si este parámetro no está definido sólo se recibirá la notificación mediante email.
 
-Ejemplo 1: Pago Realizado
+Ejemplo 1: Pago Realizado  
 En el caso de que todo el proceso haya sido correcto, la petición llevará la siguiente
 información:
 
