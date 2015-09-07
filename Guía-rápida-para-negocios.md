@@ -52,7 +52,7 @@ Campos a configurar en el botón:
 Se enviará una notificación de cada compra que realicen tus clientes con MYMOID al correo electrónico que nos facilitaste en el formulario de registro de negocios.
 Sin embargo, también se puede hacer mediante otro proceso conocido como "Llamada
 HTTP asíncrona".
-  * **Llamada HTTP asíncrona**:
+  * **Llamada HTTP asíncrona**:  
 Una vez que que hayamos verificado que el pago se ha realizado, realizaremos una petición
 HTTP asíncrona de tipo POST a la url de callback que envíes a nuestro departamento de
 soporte. Si este parámetro no está definido sólo se recibirá la notificación mediante email.
