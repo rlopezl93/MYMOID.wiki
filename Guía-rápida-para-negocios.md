@@ -80,7 +80,7 @@ información:
       }
      }
 
-* Ejemplo 2: Error en el pago  
+**Ejemplo 2: Error en el pago**  
 Cuando se produce un error se envía una descripción en la respuesta, además la orden
 queda activa en estado "AVAILABLE" para poder reintentar el pago.
 
