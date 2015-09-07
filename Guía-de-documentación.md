@@ -41,7 +41,7 @@ Al intentar realizar un pago podremos recibir errores desde la plataforma, para 
 
 1. **Realizar una devolución**  
 Luego de realizar una compra correctamente existe la posibilidad de querer devolver dicha compra. Para esto debemos
-recurrir a la documentación “[Guía de devolución de pago](https://github.com/rlop03/MYMOID/wiki/Guia-Devoluci%C3%B3n-API-Doc.)” donde encontraremos el proceso correcto para realizar una devolución de un pago previamente realizado.
+recurrir a la documentación “[Guía de devolución de pago](https://github.com/rlop03/MYMOID/wiki/Guia-Devoluci%C3%B3n-API-Doc)” donde encontraremos el proceso correcto para realizar una devolución de un pago previamente realizado.
 
 1. **Ejecutar pagos recurrentes**  
 Una vez realizado un pago correctamente, podremos realizar pagos recurrente sobre ese mismo pago. Un pago recurrente
@@ -70,7 +70,7 @@ hacer uso de la documentación “[Guía de autenticación de notificación de p
 necesaria.
 
 1. **Proceso de devolución**    
-Luego de realizar una compra correctamente existe la posibilidad de querer devolver dicha compra, para esto debemos recurrir a la documentación “[Guía de devolución de pago](https://github.com/rlop03/MYMOID/wiki/Guia-Devoluci%C3%B3n-API-Doc.)” donde encontraremos el proceso correcto para realizar una devolución de un pago previamente realizado.
+Luego de realizar una compra correctamente existe la posibilidad de querer devolver dicha compra, para esto debemos recurrir a la documentación “[Guía de devolución de pago](https://github.com/rlop03/MYMOID/wiki/Guia-Devoluci%C3%B3n-API-Doc)” donde encontraremos el proceso correcto para realizar una devolución de un pago previamente realizado.
 
 1. **Proceso de pago recurrente**  
 Una vez realizado un pago correctamente, podremos realizar pagos recurrente sobre ese mismo pago. Un pago recurrente
