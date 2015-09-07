@@ -232,7 +232,8 @@ https://api.mymoid.com/pay/order/cancel/
     }
 
 ## 4. DTOs
-**OrderDTO**
+**OrderDTO**  
+
 **@NotNull**
   
     String reference; // referencia interna de negocio. Se muestra al usuario.  
