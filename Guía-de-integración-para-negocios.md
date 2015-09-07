@@ -173,29 +173,29 @@ Aparte de la confirmación "online" de la operación de pago, MYMOID realiza una
 
 1. **Posibles códigos de error devueltos en el callback**
     
-Message: Error authenticating paymentMethod.  
-Code: Validator.mymoPay.paymentMethodAuthenticationError  
+**Message**: Error authenticating paymentMethod.  
+**Code**: Validator.mymoPay.paymentMethodAuthenticationError  
 
-Message: Operation not allowed for external merchant. Trade should contact the processing center to solve the problem.  
-Code: Validator.mymoPay.operationNotAllowedForExternalMerchant.  
+**Message**: Operation not allowed for external merchant. Trade should contact the processing center to solve the problem.  
+**Code**: Validator.mymoPay.operationNotAllowedForExternalMerchant.  
 
-Message: Gateway system error. Try in a few minutes  
-Code: Validator.mymoPay.gatewayServiceError  
+**Message**: Gateway system error. Try in a few minutes  
+**Code**: Validator.mymoPay.gatewayServiceError  
 
-Message: This payment method has expired  
-Code: Validator.mymoPay.paymentMethodExpired  
+**Message**: This payment method has expired  
+**Code**: Validator.mymoPay.paymentMethodExpired  
 
-Message: Amount too small for this transaction  
-Code: Validator.mymoPay.amountTooSmall  
+**Message**: Amount too small for this transaction  
+**Code**: Validator.mymoPay.amountTooSmall  
 
-Message: Invalid card number  
-Code: Validator.invalidCardNumber  
+**Message**: Invalid card number  
+**Code**: Validator.invalidCardNumber  
 
-Message: Error authenticating paymentMethod  
-Code: Validator.mymoPay.paymentMethodAuthenticationError  
+**Message**: Error authenticating paymentMethod  
+**Code**: Validator.mymoPay.paymentMethodAuthenticationError  
 
-Message: Operation not allowed for this payment method, use another  
-Code: Validator.mymoPay.paymentMethodNotValid  
+**Message**: Operation not allowed for this payment method, use another  
+**Code**: Validator.mymoPay.paymentMethodNotValid  
 
 ### Paso 5: Cancelar una orden de Pago  
 Cancelar una orden de pago
