@@ -2,7 +2,7 @@
 Versión 1.3 Enero 2014
 
 ## 1. Introducción  
-¡Bienvenido a MYMOID! Gracias a MYMOID, el pago por móvil que se adapta a ti, tu negocio estará preparado para aceptar pagos móvil rápidamente. En esta guía te facilitamos los pasos a seguir para realizar la integración del botón de pago de MYMOID en tu comercio electrónico, pero recuerda que en la Guía de integración para negocios, está toda la información para tu departamento técnico.
+¡Bienvenido a MYMOID! Gracias a MYMOID, el pago por móvil que se adapta a ti, tu negocio estará preparado para aceptar pagos móvil rápidamente. En esta guía te facilitamos los pasos a seguir para realizar la integración del botón de pago de MYMOID en tu comercio electrónico, pero recuerda que en la "[Guía de integración avanzada de negocios](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-de-integraci%C3%B3n-para-negocios)", está toda la información para tu departamento técnico.
 
 ## 2. Pasos para la integración
 
