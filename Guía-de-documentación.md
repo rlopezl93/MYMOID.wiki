@@ -29,7 +29,7 @@ para esto debemos ponernos en contacto con el departamento comercial y referirno
 1. **Respuesta de la plataforma**  
 Luego de realizar un pago de forma correcta la plataforma nos enviara una notificación llamada “callback” a través
 de una llamada http, a una url aportada por el comercio, para confirmar que la orden de pago fue procesada
-correctamente, para configurar estas llamadas necesitaremos la documentación “[Guía del funcionamiento del Callback](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-Funcionamiento-del-Calback-API-Doc)”.
+correctamente, para configurar estas llamadas necesitaremos la documentación “[Guía del funcionamiento del Callback](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-Funcionamiento-del-Callback-API-Doc)”.
 
 1. **Comprobar la respuesta de la plataforma**  
 La respuesta recibida de la plataforma contendrá una firma, hecha por la misma, para poder autenticar la veracidad
@@ -61,7 +61,7 @@ Para dicha integración nos referiremos a la documentación “[Guía de integra
 1. **Respuesta de la plataforma**  
 Luego de realizar un pago de forma correcta la plataforma nos enviara una notificación llamada “callback” a través
 de una llamada http, a una url aportada por el comercio, para confirmar que la orden de pago fue procesada
-correctamente, para configurar estas llamadas necesitaremos la documentación “[Guía del funcionamiento del Callback](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-Funcionamiento-del-Calback-API-Doc)”.
+correctamente, para configurar estas llamadas necesitaremos la documentación “[Guía del funcionamiento del Callback](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-Funcionamiento-del-Callback-API-Doc)”.
 
 1. **Comprobar la respuesta de la plataforma**  
 La respuesta recibida de la plataforma contendrá una firma, hecha por la misma, para poder autenticar la veracidad
