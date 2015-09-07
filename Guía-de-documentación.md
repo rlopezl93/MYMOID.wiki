@@ -23,21 +23,21 @@ a efectuar el pago.
 En este caso para integrar el formulario de pago en su web necesitara dirigirse a la documentación “[Guía de integración del formulario de pago](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-de-integraci%C3%B3n-al-formulario-de-pago)”, en esta documentación encontrara toda información necesaria para cargar el formulario de pago de forma correcta.
 
 1. **Personalización formulario de pago**  
-Opcionalmente podemos optar por personalizar el formulario de pago en el cual cargamos las ordenes a los usuarios,
-para esto debemos ponernos en contacto con el departamento comercial y referirnos a la documentación “[Guía de personalización TPV](https://github.com/rlop03/MYMOID/wiki/Guia-personalizaci%C3%B3n-web-TPV)” donde encontraremos los requisitos necesarios para poder personalizar el Formulario de pago.
+Opcionalmente podemos optar por personalizar el formulario de pago en el cual cargamos las ordenes a los usuarios.
+Para esto debemos ponernos en contacto con el departamento comercial y referirnos a la documentación “[Guía de personalización TPV](https://github.com/rlop03/MYMOID/wiki/Guia-personalizaci%C3%B3n-web-TPV)” donde encontraremos los requisitos necesarios para poder personalizar el Formulario de pago.
 
 1. **Respuesta de la plataforma**  
 Luego de realizar un pago de forma correcta la plataforma nos enviara una notificación llamada “callback” a través
 de una llamada http, a una url aportada por el comercio, para confirmar que la orden de pago fue procesada
-correctamente, para configurar estas llamadas necesitaremos la documentación “[Guía del funcionamiento del Callback](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-Funcionamiento-del-Callback-API-Doc)”.
+correctamente. Para configurar estas llamadas necesitaremos la documentación “[Guía del funcionamiento del Callback](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-Funcionamiento-del-Callback-API-Doc)”.
 
 1. **Comprobar la respuesta de la plataforma**  
 La respuesta recibida de la plataforma contendrá una firma, hecha por la misma, para poder autenticar la veracidad
-de los datos mas importantes recibidos en el “callback”, en caso de querer comprobar dicha notificación debemos hacer uso de la documentación “[Guía de autenticación de notificación de pago (Callback)](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-Autenticaci%C3%B3n-de-Notificaci%C3%B3n-de-Pago-(Callback))” donde encontraremos la información
+de los datos mas importantes recibidos en el “callback”. En caso de querer comprobar dicha notificación debemos hacer uso de la documentación “[Guía de autenticación de notificación de pago (Callback)](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-Autenticaci%C3%B3n-de-Notificaci%C3%B3n-de-Pago-(Callback))” donde encontraremos la información
 necesaria.
 
 1. **Posibles errores de plataforma**  
-Al intentar realizar un pago podremos recibir errores desde la plataforma, para identificar estos errores debemos recurrir a la documentación “[Guía códigos de error MYMOID](https://github.com/rlop03/MYMOID/wiki/C%C3%B3digos-de-error-MYMOID-API-Doc)”.
+Al intentar realizar un pago podremos recibir errores desde la plataforma. Para identificar estos errores debemos recurrir a la documentación “[Guía códigos de error MYMOID](https://github.com/rlop03/MYMOID/wiki/C%C3%B3digos-de-error-MYMOID-API-Doc)”.
 
 1. **Realizar una devolución**  
 Luego de realizar una compra correctamente existe la posibilidad de querer devolver dicha compra. Para esto debemos
@@ -61,16 +61,16 @@ Para dicha integración nos referiremos a la documentación “[Guía de integra
 1. **Respuesta de la plataforma**  
 Luego de realizar un pago de forma correcta la plataforma nos enviara una notificación llamada “callback” a través
 de una llamada http, a una url aportada por el comercio, para confirmar que la orden de pago fue procesada
-correctamente, para configurar estas llamadas necesitaremos la documentación “[Guía del funcionamiento del Callback](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-Funcionamiento-del-Callback-API-Doc)”.
+correctamente. Para configurar estas llamadas necesitaremos la documentación “[Guía del funcionamiento del Callback](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-Funcionamiento-del-Callback-API-Doc)”.
 
 1. **Comprobar la respuesta de la plataforma**  
 La respuesta recibida de la plataforma contendrá una firma, hecha por la misma, para poder autenticar la veracidad
-de los datos más importantes recibidos en el “callback”, en caso de querer comprobar dicha notificación debemos
+de los datos más importantes recibidos en el “callback”. En caso de querer comprobar dicha notificación debemos
 hacer uso de la documentación “[Guía de autenticación de notificación de pago (Callback)](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-Autenticaci%C3%B3n-de-Notificaci%C3%B3n-de-Pago-(Callback))” donde encontraremos la información
 necesaria.
 
 1. **Proceso de devolución**    
-Luego de realizar una compra correctamente existe la posibilidad de querer devolver dicha compra, para esto debemos recurrir a la documentación “[Guía de devolución de pago](https://github.com/rlop03/MYMOID/wiki/Guia-Devoluci%C3%B3n-API-Doc)” donde encontraremos el proceso correcto para realizar una devolución de un pago previamente realizado.
+Luego de realizar una compra correctamente existe la posibilidad de querer devolver dicha compra. Para esto debemos recurrir a la documentación “[Guía de devolución de pago](https://github.com/rlop03/MYMOID/wiki/Guia-Devoluci%C3%B3n-API-Doc)” donde encontraremos el proceso correcto para realizar una devolución de un pago previamente realizado.
 
 1. **Proceso de pago recurrente**  
 Una vez realizado un pago correctamente, podremos realizar pagos recurrente sobre ese mismo pago. Un pago recurrente
