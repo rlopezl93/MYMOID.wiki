@@ -33,6 +33,7 @@ El formato del fichero estará dado por una serie de características que enumer
        * **MerchantName**-­SMS_**DD-­MM-­AAAA**.csv    
 Por ejemplo: **Technoactivity**-­SMS_**03-­03-­2015**.csv
 
+
 ## 3. Ejemplo de Fichero
 
 ![](https://cloud.githubusercontent.com/assets/13959217/9518852/7b2f1a48-4cba-11e5-8c1e-179d37984fd7.png)
