@@ -20,7 +20,7 @@ la correcta interacción con nuestra plataforma.
 Este formulario web será empleado para cargar una orden de pago en la pantalla, es decir, una vez generada la orden
 de pago de manera correcta, mostrar los datos de dicha orden y solicitar los datos de la tarjeta con la cual se va
 a efectuar el pago.
-En este caso para integrar el formulario de pago en su web necesitara dirigirse a la documentación “[Guía de integración del formulario de pago](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-de-integraci%C3%B3n-al-formulario-de-tarjeta)”, en esta documentación encontrara toda información necesaria para cargar el formulario de pago de forma correcta.
+En este caso para integrar el formulario de pago en su web necesitara dirigirse a la documentación “[Guía de integración del formulario de pago](https://github.com/rlop03/MYMOID/wiki/Gu%C3%ADa-de-integraci%C3%B3n-al-formulario-de-pago)”, en esta documentación encontrara toda información necesaria para cargar el formulario de pago de forma correcta.
 
 1. **Personalización formulario de pago**  
 Opcionalmente podemos optar por personalizar el formulario de pago en el cual cargamos las ordenes a los usuarios,
