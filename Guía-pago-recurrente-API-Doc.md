@@ -3,7 +3,7 @@ Versión 1.5 Marzo 2015
 
 ## 1. Introducción
 Esta guía provee una explicación técnica del proceso de petición a la API de pago recurrente de MYMOID.
-Para empezar a utilizar esta guía, el comercio debe estar ya registrado en MYMOID y haber recibido toda la información de identificación necesaria, incluyendo su ID de comercio, ID de aplicación y Password de aplicación(APPSECRET).
+Para empezar a utilizar esta guía, el comercio debe estar ya registrado en MYMOID y haber recibido toda la información de identificación necesaria, incluyendo su ID de comercio, ID de aplicación y Password de aplicación (APPSECRET).
 
 ## 2. Implementación
 ### Creación de una nueva orden de pago basada en el id de una orden previamente pagada 
