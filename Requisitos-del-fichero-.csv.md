@@ -12,11 +12,11 @@ El formato del fichero estará dado por una serie de características que enumer
 
 ![](https://cloud.githubusercontent.com/assets/13959217/9518853/7b301d1c-4cba-11e5-906a-b039c869a8ac.png) 
 * **FORMATO**:
-    * Fecha:  
+    * **Fecha**:  
        **dd MM yyyy HH:mm** _ejemplo_: **08 Aug 2015 17:30**  
-    * Campaña:  
+    * **Campaña**:  
        El nombre de campaña debe contener menos de 30 caracteres.
-    * Tipo de envío:  
+    * **Tipo de envío**:  
        Envío vía SMS: **SMS**
 
 * **CAMPOS**:
