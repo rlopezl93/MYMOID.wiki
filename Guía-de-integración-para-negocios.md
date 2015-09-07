@@ -45,7 +45,7 @@ Cuerpo de la solicitud POST para crear una orden de pago sin preautorización:
      "payType": "PAY"
     }
 
-**La respuesta del servicio** (**Nota**: contiene los campos pertenecientes al formato estándar de respuesta del API):
+**La respuesta del servicio** (**nota**: contiene los campos pertenecientes al formato estándar de respuesta del API):
 
     {
      "status": true,
