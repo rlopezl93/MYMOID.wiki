@@ -51,7 +51,7 @@ Para esto debemos emplear la documentación “[Guía pago recurrente](https://g
 
 
 ## 3. Guía Integración vía API  
-En esta guía veremos la documentación necesaria para realizar una integración completamente vía Api, es decir, llamadas https a la plataforma de MYMOID.
+En esta guía veremos la documentación necesaria para realizar una integración completamente vía Api, es decir, llamadas https a la plataforma de MYMOID:
 
 1. **Configuración del pago**  
 En el proceso de compra, la generación de la orden de pago y el envío de la misma al usuario serán realizados a
