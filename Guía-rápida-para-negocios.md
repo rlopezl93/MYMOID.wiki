@@ -38,15 +38,15 @@ Añade el siguiente código a la plantilla de tu página web, sustituyendo los v
     </form>
 
 Campos a configurar en el botón:  
-  • Cantidad: Total de la operación. Los dos últimos dígitos se cuentan como decimales. Por ejemplo, la cantidad  1000 corresponde a 10,00.  
-  • Moneda: Código de moneda. Valores posibles: { EUR }  
-  • Referencia (150 caracteres): Referencia de la operación. Este valor debe ser único por cada operación y puede ser utilizado para identificarla dentro del sistema de tu negocio.  
-  • Concepto (100 caracteres): Concepto de la compra.  
-  • Id de aplicación: Identificador del botón.  
-  • Clave secreta de aplicación  
-  • Id de Negocio: Identificador del negocio que realiza la venta.  
-  • Url de pago completado (Opcional): Página de destino a la que se redirige la web cuando el pago ha sido completado.  
-  • Sandbox (Opcional): Activa el modo de prueba del botón.  
+  * **Cantidad**: Total de la operación. Los dos últimos dígitos se cuentan como decimales. Por ejemplo, la cantidad  1000 corresponde a 10,00.  
+  * **Moneda**: Código de moneda. Valores posibles: { EUR }  
+  * **Referencia (150 caracteres)**: Referencia de la operación. Este valor debe ser único por cada operación y puede ser utilizado para identificarla dentro del sistema de tu negocio.  
+  * **Concepto (100 caracteres)**: Concepto de la compra.  
+  * **Id de aplicación**: Identificador del botón.  
+  * **Clave secreta de aplicación**  
+  * **Id de Negocio**: Identificador del negocio que realiza la venta.  
+  * **Url de pago completado (Opcional)**: Página de destino a la que se redirige la web cuando el pago ha sido completado.  
+  * **Sandbox (Opcional)**: Activa el modo de prueba del botón.  
 
 ### Paso 4: Recibir notificaciones de compras realizadas  
 Se enviará una notificación de cada compra que realicen tus clientes con MYMOID al correo electrónico que nos facilitaste en el formulario de registro de negocios.
