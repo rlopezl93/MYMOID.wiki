@@ -45,7 +45,7 @@ Campos a configurar en el botón:
   * **Id de aplicación**: Identificador del botón.  
   * **Clave secreta de aplicación**  
   * **Id de Negocio**: Identificador del negocio que realiza la venta.  
-  * **Url de pago completado (Opcional)**: Página de destino a la que se redirige la web cuando el pago ha sido completado.  
+  * **URL de pago completado (Opcional)**: Página de destino a la que se redirige la web cuando el pago ha sido completado.  
   * **Sandbox (Opcional)**: Activa el modo de prueba del botón.  
 
 ### Paso 4: Recibir notificaciones de compras realizadas  
