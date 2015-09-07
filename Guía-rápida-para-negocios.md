@@ -9,16 +9,16 @@ Versión 1.3 Enero 2014
 ### Paso 1: Registrarse como negocio en MYMOID  
 Si aún no has realizado el registro como negocio en la web de MYMOID, escribe a
 info@mymoid.com con los siguientes datos:   
-  * Nombre de la empresa    
-  * Cif    
-  * Persona de contacto  
-  * Correo electrónico    
-  * Teléfono   
+  * **Nombre de la empresa**    
+  * **Cif**    
+  * **Persona de contacto**  
+  * **Correo electrónico**    
+  * **Teléfono**   
 
 ### Paso 2: Obtener los códigos para la integración de MYMOID  
 Al completar el formulario de registro se le enviarán, a través de un correo electrónico, los códigos necesarios para la integración:  
-  * Identificador de aplicación    
-  * Clave secreta de aplicación      
+  * **Identificador de aplicación**    
+  * **Clave secreta de aplicación**      
 
 ### Paso 3: Integrar el botón en la plantilla del sitio web  
 Añade el siguiente código a la plantilla de tu página web, sustituyendo los valores entre llaves por los datos obtenidos en el paso anterior, además de la información necesaria para realizar el pago.
@@ -52,7 +52,7 @@ Campos a configurar en el botón:
 Se enviará una notificación de cada compra que realicen tus clientes con MYMOID al correo electrónico que nos facilitaste en el formulario de registro de negocios.
 Sin embargo, también se puede hacer mediante otro proceso conocido como "Llamada
 HTTP asíncrona".
-  • Llamada HTTP asíncrona:
+  * **Llamada HTTP asíncrona**:
 Una vez que que hayamos verificado que el pago se ha realizado, realizaremos una petición
 HTTP asíncrona de tipo POST a la url de callback que envíes a nuestro departamento de
 soporte. Si este parámetro no está definido sólo se recibirá la notificación mediante email.
