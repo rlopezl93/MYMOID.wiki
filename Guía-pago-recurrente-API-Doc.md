@@ -12,7 +12,7 @@ Para implementar este servicio necesitará crear una nueva orden de pago basada 
 
 **Endpoint**
   
-    protocol://server/pay/order/reissue/{orderid}
+    protocolo://server/pay/order/reissue/{orderid}
 
 **Ejemplo:**
 https://api.mymoid.com/pay/order/reissue/350596aad1363b1dbbaf4ad7a38ed4d6075bb9497984b92f07ec8e4e55d6b0af
