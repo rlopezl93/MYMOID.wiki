@@ -7,7 +7,7 @@ requerida para realizar dichas integraciones.
 
 
 ## 2. Guía Integración del formulario de pago
-En esta guía veremos la serie de pasos a seguir para integrar el formulario de pago de MYMOID
+En esta guía veremos la serie de pasos a seguir para integrar el formulario de pago de MYMOID:
 
 1. **Generaciones de ordenes de pago**  
 La generación de una orden de pago consiste en “preparar” una orden que será enviada al usuario, a través de diversos métodos disponibles en la plataforma de MYMOID, para que este pueda realizar el pago requerido en la orden,
