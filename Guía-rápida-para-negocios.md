@@ -58,7 +58,7 @@ Una vez que que hayamos verificado que el pago se ha realizado, realizaremos una
 HTTP asíncrona de tipo POST a la url de callback que envíes a nuestro departamento de
 soporte. Si este parámetro no está definido sólo se recibirá la notificación mediante email.
 
-Ejemplo 1: Pago Realizado  
+**Ejemplo 1: Pago realizado**  
 En el caso de que todo el proceso haya sido correcto, la petición llevará la siguiente
 información:
 
@@ -80,7 +80,7 @@ información:
       }
      }
 
-Ejemplo 2: Error en el Pago  
+* Ejemplo 2: Error en el pago  
 Cuando se produce un error se envía una descripción en la respuesta, además la orden
 queda activa en estado "AVAILABLE" para poder reintentar el pago.
 
